@@ -2,6 +2,17 @@
 
 Repo: https://github.com/tongmanhthang/TNQ-12-quadruped-v2.3 (private) · bản `v2.3-ttcs` (18/12/2026)
 
+<p align="center">
+  <img src="cad/v2_3/images/TNQ12_v2_3_iso.png" width="720" alt="CAD TNQ-12 v2.3">
+</p>
+
+<p align="center">
+  <img src="results/v2_3/video/gif/ppo_3M_s0_vx0.15.gif" width="420" alt="Policy PPO đã chọn đi thẳng 0.15 m/s">
+  <img src="results/v2_3/video/gif/dang_di_goc_vx0.15.gif" width="420" alt="Dáng đi trot gốc 0.15 m/s">
+  <br><em>Trái: policy PPO đã chọn (3M bước, seed 0) đi thẳng 0.15 m/s. Phải: dáng đi trot gốc chưa có PPO, cùng lệnh. Mô phỏng MuJoCo, mô hình gối vòng kín.</em>
+  <br><sub>Nguồn ảnh động: đoạn giây 1.5–8.5 (7 s) cắt từ <code>results/v2_3/video/ttcs_residual_dr_s0_v23_vx0.15.mp4</code> (trái) và <code>results/v2_3/video/gait_v23_vx0.15.mp4</code> (phải); 480 px, 12 fps.</sub>
+</p>
+
 ## Mục tiêu
 
 Thiết kế một robot bốn chân cỡ trung dùng 12 servo loại 25 kg·cm, đưa thiết kế CAD vào mô phỏng MuJoCo, rồi huấn luyện dáng đi bằng PPO để robot **đi thẳng vững trên nền phẳng** khi khối lượng, ma sát và tải mang theo thay đổi. Repo này chỉ chứa bản thiết kế **v2.3** (CAD 16/12/2026) cùng toàn bộ mô hình, mã nguồn, policy và kết quả mô phỏng của bản này.
@@ -20,6 +31,21 @@ Mọi kết quả dưới đây là **mô phỏng**; robot chưa được chế 
 | Thân | sâu thêm 8 mm, khoang pin 170 × 54 × 30.5 mm (D-057) | `v2_3_2026-12-16/BODY_SPACE_POSTURES_v2_3.md` |
 | Điều khiển | dáng đi trot giải tích + phần hiệu chỉnh PPO (residual), mô hình servo giới hạn mô-men theo tốc độ | `robotdog/gait.py`, `robotdog/servo_model.py`, `robotdog/env.py` |
 
+<table>
+<tr>
+<td><img src="results/v2_3/hinh/H-21_mujoco_vs_fusion_iso.png" width="420"><br><em>CAD Fusion (trái) và mô hình MuJoCo (phải)</em></td>
+<td><img src="cad/v2_3/images/TNQ12_v2_3_detail_knee_linkage_FL_iso.png" width="420"><br><em>Cơ cấu gối: servo trên đùi, tay quay + thanh đẩy hình bình hành 1:1</em></td>
+</tr>
+<tr>
+<td><img src="cad/v2_3/images/TNQ12_v2_3_detail_foot_pad_FL.png" width="420"><br><em>Bàn chân ủng TPU, đế lăn R25</em></td>
+<td><img src="cad/v2_3/images/TNQ12_v2_3_interior_top.png" width="420"><br><em>Bên trong thân: ESP32-S3, PCA9685, nguồn, IMU, khoang pin</em></td>
+</tr>
+<tr>
+<td><img src="cad/v2_3/images/TNQ12_v2_3_exploded_iso.png" width="420"><br><em>Lắp ráp tách rời</em></td>
+<td><img src="cad/v2_3/images/TNQ12_v2_3_battery_bay_v24_side.png" width="420"><br><em>Khoang pin 170 × 54 × 30.5 mm (D-057)</em></td>
+</tr>
+</table>
+
 Mục lục thiết kế v2.3 và so sánh với bản trước: `v2_3_2026-12-16/README.md`. Mọi quyết định thiết kế: `DECISION_LOG.md`.
 
 ## Kết quả chính
@@ -37,6 +63,12 @@ Nguồn số liệu: `docs/07_ket_qua_cho_bao_cao.md`, mục **"v2.3"** và **"v
 | Độ vững (7 ô: khối lượng ±20 %, ma sát 0.5/1.2, tải 0.3/0.5 kg, đẩy) | 35/70 | 160/210 | 179/210 |
 | Điểm D-043 (theo seed) | 1.267 | 1.929 / 1.424 / 1.733 | 1.833 / 1.767 / 1.857 |
 
+<p align="center">
+  <img src="results/v2_3opt/fig/reward_curve_3M_6M.png" width="420">
+  <img src="results/v2_3opt/fig/success_3M_vs_6M.png" width="420">
+  <br><em>Trái: phần thưởng huấn luyện 3 seed, 0 → 3M → 6M bước. Phải: tỉ lệ đạt chuẩn theo vận tốc, KTC 95 %.</em>
+</p>
+
 **Hàm thưởng TNQ-12 (v1) và hàm thưởng gốc Leika** (B-31, B-34; 3 seed × 3M bước, có DR):
 
 | | v1 (TNQ-12) | Hàm Leika |
@@ -47,6 +79,12 @@ Nguồn số liệu: `docs/07_ket_qua_cho_bao_cao.md`, mục **"v2.3"** và **"v
 | Điểm D-043 TB 3 seed | 1.695 | 1.848 |
 
 Hàm thưởng Leika đạt chuẩn ngang hoặc hơn v1 nhưng làm servo chạm giới hạn khoảng 3 lần nhiều hơn. v1 đổi một phần độ chính xác ở 0.15 m/s lấy việc servo ít quá tải, nên được giữ cho phần cứng.
+
+<p align="center">
+  <img src="results/v2_3opt/fig/reward_leika_vs_v1.png" width="420">
+  <img src="results/v2_3opt/fig/sat_gait_vs_ppo.png" width="420">
+  <br><em>Trái: hàm thưởng Leika và v1 (đạt chuẩn, bão hoà, lệch ngang). Phải: bão hoà servo của dáng đi gốc và PPO 3M / 6M.</em>
+</p>
 
 **Bộ giữ hướng P** (ngoài policy, đa hướng, B-36; `results/v2_3opt/heading_p/`): góc xoay thân sau 10 s đi ngang/chéo giảm từ 16–32° xuống 1.7–3.3°, vận tốc ngang giữ nguyên, 0 ngã. Chưa đưa vào firmware.
 
