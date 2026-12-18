@@ -1,0 +1,21 @@
+sweep,pose,link_a,link_b,kind,value
+C_front_rear,L hipF=0.80 kneeF=-0.35 hipR=0.00 kneeR=-1.48,FL_calf,RL_calf,cham_mm3,2320.26
+C_front_rear,L hipF=0.80 kneeF=-0.35 hipR=0.27 kneeR=-1.48,FL_calf,RL_calf,cham_mm3,648.50
+C_front_rear,L hipF=1.20 kneeF=-1.48 hipR=0.00 kneeR=-1.48,FL_calf,RL_calf,cham_mm3,809.32
+C_front_rear,L hipF=1.20 kneeF=-0.35 hipR=0.00 kneeR=-2.60,FL_calf,RL_thigh,khe_mm,0.03
+C_front_rear,L hipF=1.20 kneeF=-0.35 hipR=0.00 kneeR=-2.60,FL_calf,RL_calf,cham_mm3,410.57
+C_front_rear,L hipF=1.20 kneeF=-0.35 hipR=0.00 kneeR=-1.48,FL_calf,RL_thigh,khe_mm,0.03
+C_front_rear,L hipF=1.20 kneeF=-0.35 hipR=0.00 kneeR=-1.48,FL_calf,RL_calf,cham_mm3,2702.52
+C_front_rear,L hipF=1.20 kneeF=-0.35 hipR=0.00 kneeR=-0.35,FL_calf,RL_thigh,khe_mm,0.03
+C_front_rear,L hipF=1.20 kneeF=-0.35 hipR=0.00 kneeR=-0.35,FL_calf,RL_calf,cham_mm3,949.86
+C_front_rear,L hipF=1.20 kneeF=-0.35 hipR=0.27 kneeR=-1.48,FL_calf,RL_calf,cham_mm3,2265.89
+C_front_rear,R hipF=0.80 kneeF=-0.35 hipR=0.00 kneeR=-1.48,FR_calf,RR_calf,cham_mm3,2320.26
+C_front_rear,R hipF=0.80 kneeF=-0.35 hipR=0.27 kneeR=-1.48,FR_calf,RR_calf,cham_mm3,648.50
+C_front_rear,R hipF=1.20 kneeF=-1.48 hipR=0.00 kneeR=-1.48,FR_calf,RR_calf,cham_mm3,809.32
+C_front_rear,R hipF=1.20 kneeF=-0.35 hipR=0.00 kneeR=-2.60,FR_calf,RR_thigh,khe_mm,0.03
+C_front_rear,R hipF=1.20 kneeF=-0.35 hipR=0.00 kneeR=-2.60,FR_calf,RR_calf,cham_mm3,410.57
+C_front_rear,R hipF=1.20 kneeF=-0.35 hipR=0.00 kneeR=-1.48,FR_calf,RR_thigh,khe_mm,0.03
+C_front_rear,R hipF=1.20 kneeF=-0.35 hipR=0.00 kneeR=-1.48,FR_calf,RR_calf,cham_mm3,2702.52
+C_front_rear,R hipF=1.20 kneeF=-0.35 hipR=0.00 kneeR=-0.35,FR_calf,RR_thigh,khe_mm,0.03
+C_front_rear,R hipF=1.20 kneeF=-0.35 hipR=0.00 kneeR=-0.35,FR_calf,RR_calf,cham_mm3,949.86
+C_front_rear,R hipF=1.20 kneeF=-0.35 hipR=0.27 kneeR=-1.48,FR_calf,RR_calf,cham_mm3,2265.89

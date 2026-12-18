@@ -1,0 +1,136 @@
+{
+  "decision": "D-064 lần 3 (cuối, Thắng 17/12 23:25): giữa các ứng viên đạt 10/10 ở 0.05/0.10/0.15 m/s và 0 ngã, xét thêm độ vững 7 ô (đề tài chính là đi vững khi khối lượng/ma sát/tải thay đổi). 3M seed 0 vs 6M seed 2: bão hoà 0.15 m/s bằng nhau (8.11 vs 8.13 %), độ vững 65/70 vs 60/70, điểm D-043 1.929 vs 1.857 → chọn 3M seed 0",
+  "source": "runs/ttcs_residual_dr_s0_v23/final_model.zip (trùng byte policies/ttcs_fwd_dr_v23opt/ và policies/ttcs_residual_dr_s0_v23/)",
+  "do_vung_7o": {
+    "dr_s0_3M": "65/70",
+    "dr_s2_6M": "60/70"
+  },
+  "lich_su": [
+    "23:00 lần 1: 6M seed 0 (so nhầm trung bình 3 seed) → policies/ttcs_fwd_dr_v23opt_hw_6Ms0_cu/",
+    "23:15 lần 2: 6M seed 2 (từng seed, bão hoà TB 3 vận tốc) → policies/ttcs_fwd_dr_v23opt_hw_6Ms2_cu/",
+    "23:25 lần 3: 3M seed 0 (thêm độ vững)"
+  ],
+  "eval": "results/v2_3opt/eval/summary.csv (seed đánh giá 5000–5009)",
+  "bang": {
+    "dr_s0_3M": {
+      "succ_0.05/0.10/0.15": [
+        "10/10",
+        "10/10",
+        "10/10"
+      ],
+      "fell": 0,
+      "tau_sat_%": [
+        2.82,
+        4.26,
+        8.11
+      ],
+      "tau_sat_TB3_%": 5.06,
+      "lateral_abs_m": [
+        0.043,
+        0.057,
+        0.083
+      ],
+      "diem_D043": 1.929
+    },
+    "dr_s1_3M": {
+      "succ_0.05/0.10/0.15": [
+        "10/10",
+        "10/10",
+        "6/10"
+      ],
+      "fell": 0,
+      "tau_sat_%": [
+        2.54,
+        2.13,
+        6.98
+      ],
+      "tau_sat_TB3_%": 3.88,
+      "lateral_abs_m": [
+        0.01,
+        0.098,
+        0.209
+      ],
+      "diem_D043": 1.424
+    },
+    "dr_s2_3M": {
+      "succ_0.05/0.10/0.15": [
+        "10/10",
+        "10/10",
+        "8/10"
+      ],
+      "fell": 0,
+      "tau_sat_%": [
+        7.9,
+        7.78,
+        17.41
+      ],
+      "tau_sat_TB3_%": 11.03,
+      "lateral_abs_m": [
+        0.06,
+        0.071,
+        0.193
+      ],
+      "diem_D043": 1.733
+    },
+    "dr_s0_6M": {
+      "succ_0.05/0.10/0.15": [
+        "10/10",
+        "10/10",
+        "8/10"
+      ],
+      "fell": 0,
+      "tau_sat_%": [
+        1.88,
+        2.68,
+        4.05
+      ],
+      "tau_sat_TB3_%": 2.87,
+      "lateral_abs_m": [
+        0.014,
+        0.052,
+        0.165
+      ],
+      "diem_D043": 1.833
+    },
+    "dr_s1_6M": {
+      "succ_0.05/0.10/0.15": [
+        "10/10",
+        "10/10",
+        "9/10"
+      ],
+      "fell": 0,
+      "tau_sat_%": [
+        1.61,
+        1.9,
+        4.1
+      ],
+      "tau_sat_TB3_%": 2.54,
+      "lateral_abs_m": [
+        0.02,
+        0.092,
+        0.136
+      ],
+      "diem_D043": 1.767
+    },
+    "dr_s2_6M": {
+      "succ_0.05/0.10/0.15": [
+        "10/10",
+        "10/10",
+        "10/10"
+      ],
+      "fell": 0,
+      "tau_sat_%": [
+        2.59,
+        2.5,
+        8.13
+      ],
+      "tau_sat_TB3_%": 4.41,
+      "lateral_abs_m": [
+        0.013,
+        0.021,
+        0.053
+      ],
+      "diem_D043": 1.857
+    }
+  }
+}

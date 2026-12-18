@@ -1,0 +1,665 @@
+{
+ "colors": {
+  "ivory": [
+   0.93,
+   0.91,
+   0.86
+  ],
+  "charcoal": [
+   0.16,
+   0.16,
+   0.17
+  ],
+  "teal": [
+   0.0,
+   0.55,
+   0.6
+  ],
+  "servo": [
+   0.08,
+   0.08,
+   0.08
+  ],
+  "petg": [
+   0.11,
+   0.11,
+   0.12
+  ],
+  "tpu": [
+   0.05,
+   0.05,
+   0.05
+  ],
+  "silver": [
+   0.75,
+   0.76,
+   0.78
+  ],
+  "unknown": [
+   0.1,
+   0.35,
+   0.22
+  ],
+  "e_121212": [
+   0.071,
+   0.071,
+   0.071
+  ],
+  "e_c8cace": [
+   0.784,
+   0.792,
+   0.808
+  ],
+  "e_1e3c6e": [
+   0.118,
+   0.235,
+   0.431
+  ],
+  "e_141414": [
+   0.08,
+   0.08,
+   0.08
+  ],
+  "e_f2bf1a": [
+   0.95,
+   0.75,
+   0.1
+  ],
+  "e_ebebe6": [
+   0.92,
+   0.92,
+   0.9
+  ],
+  "e_337333": [
+   0.2,
+   0.45,
+   0.2
+  ],
+  "e_bfc2c7": [
+   0.75,
+   0.76,
+   0.78
+  ],
+  "e_1a4099": [
+   0.1,
+   0.25,
+   0.6
+  ],
+  "e_1a7333": [
+   0.1,
+   0.45,
+   0.2
+  ],
+  "e_262626": [
+   0.15,
+   0.15,
+   0.15
+  ]
+ },
+ "links": {
+  "base": {
+   "servo": {
+    "file": "vis/base__servo.stl",
+    "bodies": [
+     "servo_abad_FL_case",
+     "servo_abad_FL_flange",
+     "servo_abad_FL_boss",
+     "servo_abad_FL_spline25T",
+     "servo_abad_FR_case",
+     "servo_abad_FR_flange",
+     "servo_abad_FR_boss",
+     "servo_abad_FR_spline25T",
+     "servo_abad_RL_case",
+     "servo_abad_RL_flange",
+     "servo_abad_RL_boss",
+     "servo_abad_RL_spline25T",
+     "servo_abad_RR_case",
+     "servo_abad_RR_flange",
+     "servo_abad_RR_boss",
+     "servo_abad_RR_spline25T"
+    ]
+   },
+   "charcoal": {
+    "file": "vis/base__charcoal.stl",
+    "bodies": [
+     "bearing_bracket_F",
+     "bearing_bracket_R",
+     "deck_lower",
+     "deck_upper",
+     "standoff_M2_5_h5",
+     "standoff_M2_5_h5 (1)",
+     "standoff_M2_5_h5 (2)",
+     "standoff_M2_5_h5 (3)",
+     "standoff_M2_5_h5 (4)",
+     "standoff_M2_5_h5 (5)",
+     "standoff_M2_5_h5 (6)",
+     "standoff_M2_5_h5 (7)",
+     "keel_F",
+     "keel_R",
+     "chassis_tub",
+     "bulkhead_F",
+     "bulkhead_R"
+    ]
+   },
+   "ivory": {
+    "file": "vis/base__ivory.stl",
+    "bodies": [
+     "head",
+     "tail",
+     "header_female_2x22_ESP32",
+     "top_cover_front",
+     "top_cover_rear"
+    ]
+   },
+   "e_121212": {
+    "file": "vis/base__e_121212.stl",
+    "bodies": [
+     "camera_lens"
+    ]
+   },
+   "e_c8cace": {
+    "file": "vis/base__e_c8cace.stl",
+    "bodies": [
+     "ultrasonic_HC_SR04",
+     "ultrasonic_HC_SR04 (1)"
+    ]
+   },
+   "e_1e3c6e": {
+    "file": "vis/base__e_1e3c6e.stl",
+    "bodies": [
+     "battery_LiPo_2S_3000"
+    ]
+   },
+   "silver": {
+    "file": "vis/base__silver.stl",
+    "bodies": [
+     "bolt_M5x20_ISO4762_abad_FL",
+     "spacer_7.5x5.3x3_abad_FL",
+     "nut_M5_nylock_DIN985_abad_FL",
+     "bolt_M5x20_ISO4762_abad_FR",
+     "spacer_7.5x5.3x3_abad_FR",
+     "nut_M5_nylock_DIN985_abad_FR",
+     "bolt_M5x20_ISO4762_abad_RL",
+     "spacer_7.5x5.3x3_abad_RL",
+     "nut_M5_nylock_DIN985_abad_RL",
+     "bolt_M5x20_ISO4762_abad_RR",
+     "spacer_7.5x5.3x3_abad_RR",
+     "nut_M5_nylock_DIN985_abad_RR"
+    ]
+   },
+   "e_141414": {
+    "file": "vis/base__e_141414.stl",
+    "bodies": [
+     "switch_rocker_KCD1_main",
+     "fuse_holder_ATM_25A",
+     "MOSFET_servo_cutoff",
+     "capacitor_2200uF_16V",
+     "power_distribution_block",
+     "ESP32_S3_DevKitC1_PCB",
+     "PCA9685_servo_headers_4x3x4",
+     "PCA9685_IC_TSSOP28",
+     "PCA9685_io_headers_2x6",
+     "LM2596_caps_220uF_x2",
+     "LM2596_IC_TO263",
+     "MPU6050_chip",
+     "GY521_header_1x8",
+     "INA219_shunt_R010",
+     "INA219_header_1x6",
+     "SZBK07_caps_x2"
+    ]
+   },
+   "e_f2bf1a": {
+    "file": "vis/base__e_f2bf1a.stl",
+    "bodies": [
+     "xt60_panel_charge"
+    ]
+   },
+   "e_ebebe6": {
+    "file": "vis/base__e_ebebe6.stl",
+    "bodies": [
+     "jst_xh3_balance_port"
+    ]
+   },
+   "e_337333": {
+    "file": "vis/base__e_337333.stl",
+    "bodies": [
+     "perfboard_70x30_ESP32_carrier"
+    ]
+   },
+   "e_bfc2c7": {
+    "file": "vis/base__e_bfc2c7.stl",
+    "bodies": [
+     "ESP32_S3_WROOM1_module",
+     "ESP32_S3_USB_x2",
+     "SZBK07_heatsinks_x2"
+    ]
+   },
+   "e_1a4099": {
+    "file": "vis/base__e_1a4099.stl",
+    "bodies": [
+     "PCA9685_Adafruit815_PCB",
+     "LM2596_module_PCB",
+     "LM2596_trimmer",
+     "GY521_MPU6050_PCB",
+     "INA219_module_PCB",
+     "INA219_screw_terminal",
+     "SZBK07_PCB_60x54",
+     "SZBK07_terminals"
+    ]
+   },
+   "e_1a7333": {
+    "file": "vis/base__e_1a7333.stl",
+    "bodies": [
+     "PCA9685_power_terminal"
+    ]
+   },
+   "e_262626": {
+    "file": "vis/base__e_262626.stl",
+    "bodies": [
+     "LM2596_inductor",
+     "SZBK07_inductor"
+    ]
+   }
+  },
+  "FL_calf": {
+   "petg": {
+    "file": "vis/FL_calf__petg.stl",
+    "bodies": [
+     "calf_v23"
+    ]
+   },
+   "silver": {
+    "file": "vis/FL_calf__silver.stl",
+    "bodies": [
+     "knee_shaft_ISO7379_d5x45",
+     "spacer_8x5.1x6.5_knee",
+     "pin_ISO7379_d4x16_M3_calf_through",
+     "nut_M3_DIN439_thin_calf",
+     "bolt_M3x18_ISO4762_foot_v23",
+     "nut_M3_nylock_DIN985_foot_v23"
+    ]
+   },
+   "tpu": {
+    "file": "vis/FL_calf__tpu.stl",
+    "bodies": [
+     "foot_paw_TPU_dog"
+    ]
+   }
+  },
+  "FL_shoulder": {
+   "silver": {
+    "file": "vis/FL_shoulder__silver.stl",
+    "bodies": [
+     "abad_horn_25T",
+     "bearing_625ZZ",
+     "bearing_625ZZ_hip_outer"
+    ]
+   },
+   "teal": {
+    "file": "vis/FL_shoulder__teal.stl",
+    "bodies": [
+     "shoulder_bracket"
+    ]
+   },
+   "servo": {
+    "file": "vis/FL_shoulder__servo.stl",
+    "bodies": [
+     "servo_hip_case",
+     "servo_hip_flange",
+     "servo_hip_boss",
+     "servo_hip_spline25T"
+    ]
+   }
+  },
+  "FL_thigh": {
+   "silver": {
+    "file": "vis/FL_thigh__silver.stl",
+    "bodies": [
+     "hip_horn_25T",
+     "dowel_pin_5x14_ISO8734_hip",
+     "spacer_7.5x5.2x2_hip",
+     "bearing_625ZZ_knee_inner",
+     "bearing_635ZZ_knee_outer",
+     "spacer_8x5.1x18_knee_between_bearings"
+    ]
+   },
+   "servo": {
+    "file": "vis/FL_thigh__servo.stl",
+    "bodies": [
+     "servo_knee_case",
+     "servo_knee_flange",
+     "servo_knee_boss",
+     "servo_knee_spline25T"
+    ]
+   },
+   "petg": {
+    "file": "vis/FL_thigh__petg.stl",
+    "bodies": [
+     "femur_v23_inner",
+     "femur_v23_outer"
+    ]
+   },
+   "linkage": {
+    "file": "vis/FL_thigh__linkage.stl",
+    "bodies": [
+     "knee_link_rod_Al_6x2.5",
+     "pin_ISO7379_d4_M3_crank",
+     "nut_M3_DIN439_thin_crank",
+     "horn_disc_25T_knee",
+     "knee_crank_plate_Al_2.5",
+     "screw_M3x6_horn_knee_x4"
+    ]
+   }
+  },
+  "FR_calf": {
+   "petg": {
+    "file": "vis/FR_calf__petg.stl",
+    "bodies": [
+     "calf_v23"
+    ]
+   },
+   "silver": {
+    "file": "vis/FR_calf__silver.stl",
+    "bodies": [
+     "knee_shaft_ISO7379_d5x45",
+     "spacer_8x5.1x6.5_knee",
+     "pin_ISO7379_d4x16_M3_calf_through",
+     "nut_M3_DIN439_thin_calf",
+     "bolt_M3x18_ISO4762_foot_v23",
+     "nut_M3_nylock_DIN985_foot_v23"
+    ]
+   },
+   "tpu": {
+    "file": "vis/FR_calf__tpu.stl",
+    "bodies": [
+     "foot_paw_TPU_dog"
+    ]
+   }
+  },
+  "FR_shoulder": {
+   "silver": {
+    "file": "vis/FR_shoulder__silver.stl",
+    "bodies": [
+     "abad_horn_25T",
+     "bearing_625ZZ",
+     "bearing_625ZZ_hip_outer"
+    ]
+   },
+   "teal": {
+    "file": "vis/FR_shoulder__teal.stl",
+    "bodies": [
+     "shoulder_bracket"
+    ]
+   },
+   "servo": {
+    "file": "vis/FR_shoulder__servo.stl",
+    "bodies": [
+     "servo_hip_case",
+     "servo_hip_flange",
+     "servo_hip_boss",
+     "servo_hip_spline25T"
+    ]
+   }
+  },
+  "FR_thigh": {
+   "silver": {
+    "file": "vis/FR_thigh__silver.stl",
+    "bodies": [
+     "hip_horn_25T",
+     "dowel_pin_5x14_ISO8734_hip",
+     "spacer_7.5x5.2x2_hip",
+     "bearing_625ZZ_knee_inner",
+     "bearing_635ZZ_knee_outer",
+     "spacer_8x5.1x18_knee_between_bearings"
+    ]
+   },
+   "servo": {
+    "file": "vis/FR_thigh__servo.stl",
+    "bodies": [
+     "servo_knee_case",
+     "servo_knee_flange",
+     "servo_knee_boss",
+     "servo_knee_spline25T"
+    ]
+   },
+   "petg": {
+    "file": "vis/FR_thigh__petg.stl",
+    "bodies": [
+     "femur_v23_outer",
+     "femur_v23_inner"
+    ]
+   },
+   "linkage": {
+    "file": "vis/FR_thigh__linkage.stl",
+    "bodies": [
+     "knee_link_rod_Al_6x2.5",
+     "pin_ISO7379_d4_M3_crank",
+     "nut_M3_DIN439_thin_crank",
+     "horn_disc_25T_knee",
+     "knee_crank_plate_Al_2.5",
+     "screw_M3x6_horn_knee_x4"
+    ]
+   }
+  },
+  "RL_calf": {
+   "petg": {
+    "file": "vis/RL_calf__petg.stl",
+    "bodies": [
+     "calf_v23"
+    ]
+   },
+   "silver": {
+    "file": "vis/RL_calf__silver.stl",
+    "bodies": [
+     "knee_shaft_ISO7379_d5x45",
+     "spacer_8x5.1x6.5_knee",
+     "pin_ISO7379_d4x16_M3_calf_through",
+     "nut_M3_DIN439_thin_calf",
+     "bolt_M3x18_ISO4762_foot_v23",
+     "nut_M3_nylock_DIN985_foot_v23"
+    ]
+   },
+   "tpu": {
+    "file": "vis/RL_calf__tpu.stl",
+    "bodies": [
+     "foot_paw_TPU_dog"
+    ]
+   }
+  },
+  "RL_shoulder": {
+   "silver": {
+    "file": "vis/RL_shoulder__silver.stl",
+    "bodies": [
+     "abad_horn_25T",
+     "bearing_625ZZ",
+     "bearing_625ZZ_hip_outer"
+    ]
+   },
+   "teal": {
+    "file": "vis/RL_shoulder__teal.stl",
+    "bodies": [
+     "shoulder_bracket"
+    ]
+   },
+   "servo": {
+    "file": "vis/RL_shoulder__servo.stl",
+    "bodies": [
+     "servo_hip_case",
+     "servo_hip_flange",
+     "servo_hip_boss",
+     "servo_hip_spline25T"
+    ]
+   }
+  },
+  "RL_thigh": {
+   "silver": {
+    "file": "vis/RL_thigh__silver.stl",
+    "bodies": [
+     "hip_horn_25T",
+     "dowel_pin_5x14_ISO8734_hip",
+     "spacer_7.5x5.2x2_hip",
+     "bearing_625ZZ_knee_inner",
+     "bearing_635ZZ_knee_outer",
+     "spacer_8x5.1x18_knee_between_bearings"
+    ]
+   },
+   "servo": {
+    "file": "vis/RL_thigh__servo.stl",
+    "bodies": [
+     "servo_knee_case",
+     "servo_knee_flange",
+     "servo_knee_boss",
+     "servo_knee_spline25T"
+    ]
+   },
+   "petg": {
+    "file": "vis/RL_thigh__petg.stl",
+    "bodies": [
+     "femur_v23_inner",
+     "femur_v23_outer"
+    ]
+   },
+   "linkage": {
+    "file": "vis/RL_thigh__linkage.stl",
+    "bodies": [
+     "knee_link_rod_Al_6x2.5",
+     "pin_ISO7379_d4_M3_crank",
+     "nut_M3_DIN439_thin_crank",
+     "horn_disc_25T_knee",
+     "knee_crank_plate_Al_2.5",
+     "screw_M3x6_horn_knee_x4"
+    ]
+   }
+  },
+  "RR_calf": {
+   "petg": {
+    "file": "vis/RR_calf__petg.stl",
+    "bodies": [
+     "calf_v23"
+    ]
+   },
+   "silver": {
+    "file": "vis/RR_calf__silver.stl",
+    "bodies": [
+     "knee_shaft_ISO7379_d5x45",
+     "spacer_8x5.1x6.5_knee",
+     "pin_ISO7379_d4x16_M3_calf_through",
+     "nut_M3_DIN439_thin_calf",
+     "bolt_M3x18_ISO4762_foot_v23",
+     "nut_M3_nylock_DIN985_foot_v23"
+    ]
+   },
+   "tpu": {
+    "file": "vis/RR_calf__tpu.stl",
+    "bodies": [
+     "foot_paw_TPU_dog"
+    ]
+   }
+  },
+  "RR_shoulder": {
+   "silver": {
+    "file": "vis/RR_shoulder__silver.stl",
+    "bodies": [
+     "abad_horn_25T",
+     "bearing_625ZZ",
+     "bearing_625ZZ_hip_outer"
+    ]
+   },
+   "teal": {
+    "file": "vis/RR_shoulder__teal.stl",
+    "bodies": [
+     "shoulder_bracket"
+    ]
+   },
+   "servo": {
+    "file": "vis/RR_shoulder__servo.stl",
+    "bodies": [
+     "servo_hip_case",
+     "servo_hip_flange",
+     "servo_hip_boss",
+     "servo_hip_spline25T"
+    ]
+   }
+  },
+  "RR_thigh": {
+   "silver": {
+    "file": "vis/RR_thigh__silver.stl",
+    "bodies": [
+     "hip_horn_25T",
+     "dowel_pin_5x14_ISO8734_hip",
+     "spacer_7.5x5.2x2_hip",
+     "bearing_625ZZ_knee_inner",
+     "bearing_635ZZ_knee_outer",
+     "spacer_8x5.1x18_knee_between_bearings"
+    ]
+   },
+   "servo": {
+    "file": "vis/RR_thigh__servo.stl",
+    "bodies": [
+     "servo_knee_case",
+     "servo_knee_flange",
+     "servo_knee_boss",
+     "servo_knee_spline25T"
+    ]
+   },
+   "petg": {
+    "file": "vis/RR_thigh__petg.stl",
+    "bodies": [
+     "femur_v23_outer",
+     "femur_v23_inner"
+    ]
+   },
+   "linkage": {
+    "file": "vis/RR_thigh__linkage.stl",
+    "bodies": [
+     "knee_link_rod_Al_6x2.5",
+     "pin_ISO7379_d4_M3_crank",
+     "nut_M3_DIN439_thin_crank",
+     "horn_disc_25T_knee",
+     "knee_crank_plate_Al_2.5",
+     "screw_M3x6_horn_knee_x4"
+    ]
+   }
+  }
+ },
+ "unknown_bodies": [],
+ "part_color_bodies": {
+  "camera_lens": "e_121212",
+  "ultrasonic_HC_SR04": "e_c8cace",
+  "ultrasonic_HC_SR04 (1)": "e_c8cace",
+  "battery_LiPo_2S_3000": "e_1e3c6e",
+  "switch_rocker_KCD1_main": "e_141414",
+  "xt60_panel_charge": "e_f2bf1a",
+  "jst_xh3_balance_port": "e_ebebe6",
+  "fuse_holder_ATM_25A": "e_141414",
+  "MOSFET_servo_cutoff": "e_141414",
+  "capacitor_2200uF_16V": "e_141414",
+  "power_distribution_block": "e_141414",
+  "perfboard_70x30_ESP32_carrier": "e_337333",
+  "ESP32_S3_DevKitC1_PCB": "e_141414",
+  "ESP32_S3_WROOM1_module": "e_bfc2c7",
+  "ESP32_S3_USB_x2": "e_bfc2c7",
+  "PCA9685_Adafruit815_PCB": "e_1a4099",
+  "PCA9685_servo_headers_4x3x4": "e_141414",
+  "PCA9685_IC_TSSOP28": "e_141414",
+  "PCA9685_power_terminal": "e_1a7333",
+  "PCA9685_io_headers_2x6": "e_141414",
+  "LM2596_module_PCB": "e_1a4099",
+  "LM2596_caps_220uF_x2": "e_141414",
+  "LM2596_inductor": "e_262626",
+  "LM2596_IC_TO263": "e_141414",
+  "LM2596_trimmer": "e_1a4099",
+  "GY521_MPU6050_PCB": "e_1a4099",
+  "MPU6050_chip": "e_141414",
+  "GY521_header_1x8": "e_141414",
+  "INA219_module_PCB": "e_1a4099",
+  "INA219_shunt_R010": "e_141414",
+  "INA219_screw_terminal": "e_1a4099",
+  "INA219_header_1x6": "e_141414",
+  "SZBK07_PCB_60x54": "e_1a4099",
+  "SZBK07_heatsinks_x2": "e_bfc2c7",
+  "SZBK07_inductor": "e_262626",
+  "SZBK07_caps_x2": "e_141414",
+  "SZBK07_terminals": "e_1a4099"
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "chon": "ttcs_omni_nodr_s0_v23",
+ "tieu_chi": "giống D-043 (policies/ttcs_residual_nodr_s2_v23/selection.json), áp cho 6 lượt ttcs_omni_*_v23 trên bộ đánh giá đi tiến (results/v2_3/eval_suite_omni/); thêm bộ 10 hướng results/v2_3/eval_suite/dirs_episodes.csv (0 ngã mọi policy).",
+ "xep_hang": [
+  {
+   "controller": "nodr_s0",
+   "group": "nodr",
+   "main_success": 1.0,
+   "robust_success": 0.7333333333333333,
+   "main_falls": 0,
+   "robust_falls": 1,
+   "main_v_fwd_vx0.15": 0.1437716521693514,
+   "main_abs_lateral": 0.0643214331786893,
+   "main_tau_sat": 8.867333333333333,
+   "main_tau_rms": 0.5364248093356747,
+   "score": 1.7333333333333334
+  },
+  {
+   "controller": "nodr_s2",
+   "group": "nodr",
+   "main_success": 1.0,
+   "robust_success": 0.7092896174863388,
+   "main_falls": 0,
+   "robust_falls": 0,
+   "main_v_fwd_vx0.15": 0.1457958229711,
+   "main_abs_lateral": 0.0595143373432939,
+   "main_tau_sat": 5.364000000000001,
+   "main_tau_rms": 0.5280522725955982,
+   "score": 1.7092896174863388
+  },
+  {
+   "controller": "nodr_s1",
+   "group": "nodr",
+   "main_success": 1.0,
+   "robust_success": 0.6557377049180327,
+   "main_falls": 0,
+   "robust_falls": 0,
+   "main_v_fwd_vx0.15": 0.147142515901514,
+   "main_abs_lateral": 0.0384226544110426,
+   "main_tau_sat": 6.054666666666667,
+   "main_tau_rms": 0.527113312723086,
+   "score": 1.6557377049180326
+  },
+  {
+   "controller": "dr_s0",
+   "group": "dr",
+   "main_success": 1.0,
+   "robust_success": 0.6546448087431694,
+   "main_falls": 0,
+   "robust_falls": 1,
+   "main_v_fwd_vx0.15": 0.1448127690976977,
+   "main_abs_lateral": 0.0627802070805556,
+   "main_tau_sat": 6.807333333333333,
+   "main_tau_rms": 0.5380531451418733,
+   "score": 1.6546448087431695
+  },
+  {
+   "controller": "dr_s1",
+   "group": "dr",
+   "main_success": 1.0,
+   "robust_success": 0.6174863387978142,
+   "main_falls": 0,
+   "robust_falls": 3,
+   "main_v_fwd_vx0.15": 0.1514461466186631,
+   "main_abs_lateral": 0.0797408181532453,
+   "main_tau_sat": 7.09,
+   "main_tau_rms": 0.5179953459578769,
+   "score": 1.6174863387978142
+  },
+  {
+   "controller": "dr_s2",
+   "group": "dr",
+   "main_success": 0.8666666666666667,
+   "robust_success": 0.4207650273224044,
+   "main_falls": 0,
+   "robust_falls": 1,
+   "main_v_fwd_vx0.15": 0.1461320015225405,
+   "main_abs_lateral": 0.1843652119525926,
+   "main_tau_sat": 10.437333333333331,
+   "main_tau_rms": 0.5548751362205445,
+   "score": 1.287431693989071
+  },
+  {
+   "controller": "gait",
+   "group": "gait",
+   "main_success": 0.8333333333333334,
+   "robust_success": 0.4404371584699453,
+   "main_falls": 0,
+   "robust_falls": 2,
+   "main_v_fwd_vx0.15": 0.1561298352056838,
+   "main_abs_lateral": 0.098763644270711,
+   "main_tau_sat": 22.949333333333332,
+   "main_tau_rms": 0.5655244324284495,
+   "score": 1.2737704918032788
+  }
+ ]
+}

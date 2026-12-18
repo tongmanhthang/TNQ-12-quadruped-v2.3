@@ -1,0 +1,227 @@
+[
+ {
+  "part": "thanh đẩy Al 6061 6x2.5",
+  "case": "kéo tại lỗ chốt, tau 1.79 N.m (giới hạn mô phỏng)",
+  "value": 19.38,
+  "unit": "MPa",
+  "limit": 276.0,
+  "SF": 14.2,
+  "note": ""
+ },
+ {
+  "part": "thanh đẩy Al 6061 6x2.5",
+  "case": "mất ổn định (Euler, 2 đầu khớp), tau 1.79 N.m (giới hạn mô phỏng)",
+  "value": 188.99,
+  "unit": "N",
+  "limit": 1384,
+  "SF": 7.3,
+  "note": "Pcr Euler"
+ },
+ {
+  "part": "chốt vai ISO 7379 Ø4 (tay quay)",
+  "case": "uốn công-xôn 3 mm, tau 1.79 N.m (giới hạn mô phỏng)",
+  "value": 90.24,
+  "unit": "MPa",
+  "limit": 640.0,
+  "SF": 7.1,
+  "note": "cấp bền 8.8 [giả định]"
+ },
+ {
+  "part": "chốt vai ISO 7379 Ø4",
+  "case": "cắt 1 mặt, tau 1.79 N.m (giới hạn mô phỏng)",
+  "value": 15.04,
+  "unit": "MPa",
+  "limit": 371.2,
+  "SF": 24.7,
+  "note": ""
+ },
+ {
+  "part": "tay quay Al 6061 dày 2.5",
+  "case": "uốn tại mép moay-ơ, tau 1.79 N.m (giới hạn mô phỏng)",
+  "value": 50.34,
+  "unit": "MPa",
+  "limit": 276.0,
+  "SF": 5.5,
+  "note": ""
+ },
+ {
+  "part": "chốt vai Ø4 xuyên cẳng",
+  "case": "uốn công-xôn 2.75 mm, tau 1.79 N.m (giới hạn mô phỏng)",
+  "value": 82.72,
+  "unit": "MPa",
+  "limit": 640.0,
+  "SF": 7.7,
+  "note": ""
+ },
+ {
+  "part": "cẳng PETG - lỗ chốt xuyên Ø4 x 12",
+  "case": "ép mặt (phân bố đều + mô-men), tau 1.79 N.m (giới hạn mô phỏng)",
+  "value": 21.16,
+  "unit": "MPa",
+  "limit": 30.0,
+  "SF": 1.4,
+  "note": "nên ép ống lót đồng Ø6/4"
+ },
+ {
+  "part": "4 vít M3 tay quay-horn",
+  "case": "cắt, tau 1.79 N.m (giới hạn mô phỏng)",
+  "value": 10.13,
+  "unit": "MPa",
+  "limit": 371.2,
+  "SF": 36.6,
+  "note": "đường kính chân ren ~2.5"
+ },
+ {
+  "part": "ổ ngoài 635ZZ gối",
+  "case": "hướng kính (tĩnh học dầm), tau 1.79 N.m (giới hạn mô phỏng)",
+  "value": 309.66,
+  "unit": "N",
+  "limit": 1060.0,
+  "SF": 3.4,
+  "note": "C0r ~1.06 kN [catalogue tham khảo, cần đối chiếu]"
+ },
+ {
+  "part": "ổ trong 625ZZ gối",
+  "case": "hướng kính (ngược chiều), tau 1.79 N.m (giới hạn mô phỏng)",
+  "value": 80.67,
+  "unit": "N",
+  "limit": 670.0,
+  "SF": 8.3,
+  "note": "C0r ~670 N [catalogue tham khảo]"
+ },
+ {
+  "part": "thanh đẩy Al 6061 6x2.5",
+  "case": "kéo tại lỗ chốt, tau 2.38 N.m (kẹt servo)",
+  "value": 25.77,
+  "unit": "MPa",
+  "limit": 276.0,
+  "SF": 10.7,
+  "note": ""
+ },
+ {
+  "part": "thanh đẩy Al 6061 6x2.5",
+  "case": "mất ổn định (Euler, 2 đầu khớp), tau 2.38 N.m (kẹt servo)",
+  "value": 251.29,
+  "unit": "N",
+  "limit": 1384,
+  "SF": 5.5,
+  "note": "Pcr Euler"
+ },
+ {
+  "part": "chốt vai ISO 7379 Ø4 (tay quay)",
+  "case": "uốn công-xôn 3 mm, tau 2.38 N.m (kẹt servo)",
+  "value": 119.98,
+  "unit": "MPa",
+  "limit": 640.0,
+  "SF": 5.3,
+  "note": "cấp bền 8.8 [giả định]"
+ },
+ {
+  "part": "chốt vai ISO 7379 Ø4",
+  "case": "cắt 1 mặt, tau 2.38 N.m (kẹt servo)",
+  "value": 20.0,
+  "unit": "MPa",
+  "limit": 371.2,
+  "SF": 18.6,
+  "note": ""
+ },
+ {
+  "part": "tay quay Al 6061 dày 2.5",
+  "case": "uốn tại mép moay-ơ, tau 2.38 N.m (kẹt servo)",
+  "value": 66.94,
+  "unit": "MPa",
+  "limit": 276.0,
+  "SF": 4.1,
+  "note": ""
+ },
+ {
+  "part": "chốt vai Ø4 xuyên cẳng",
+  "case": "uốn công-xôn 2.75 mm, tau 2.38 N.m (kẹt servo)",
+  "value": 109.98,
+  "unit": "MPa",
+  "limit": 640.0,
+  "SF": 5.8,
+  "note": ""
+ },
+ {
+  "part": "cẳng PETG - lỗ chốt xuyên Ø4 x 12",
+  "case": "ép mặt (phân bố đều + mô-men), tau 2.38 N.m (kẹt servo)",
+  "value": 28.14,
+  "unit": "MPa",
+  "limit": 30.0,
+  "SF": 1.1,
+  "note": "nên ép ống lót đồng Ø6/4"
+ },
+ {
+  "part": "4 vít M3 tay quay-horn",
+  "case": "cắt, tau 2.38 N.m (kẹt servo)",
+  "value": 13.47,
+  "unit": "MPa",
+  "limit": 371.2,
+  "SF": 27.6,
+  "note": "đường kính chân ren ~2.5"
+ },
+ {
+  "part": "ổ ngoài 635ZZ gối",
+  "case": "hướng kính (tĩnh học dầm), tau 2.38 N.m (kẹt servo)",
+  "value": 389.85,
+  "unit": "N",
+  "limit": 1060.0,
+  "SF": 2.7,
+  "note": "C0r ~1.06 kN [catalogue tham khảo, cần đối chiếu]"
+ },
+ {
+  "part": "ổ trong 625ZZ gối",
+  "case": "hướng kính (ngược chiều), tau 2.38 N.m (kẹt servo)",
+  "value": 98.56,
+  "unit": "N",
+  "limit": 670.0,
+  "SF": 6.8,
+  "note": "C0r ~670 N [catalogue tham khảo]"
+ },
+ {
+  "part": "đùi PETG thân dưới 20.5 x 29 mm",
+  "case": "uốn do mô-men hông 1.79 N.m",
+  "value": 0.88,
+  "unit": "MPa",
+  "limit": 20.0,
+  "SF": 22.7,
+  "note": ""
+ },
+ {
+  "part": "đùi PETG thân dưới",
+  "case": "nén do lực thanh đẩy 251 N",
+  "value": 0.42,
+  "unit": "MPa",
+  "limit": 20.0,
+  "SF": 47.4,
+  "note": ""
+ },
+ {
+  "part": "cẳng PETG tại chốt (20 x 12)",
+  "case": "uốn dọc (mặt phẳng chân), mô-men gối 1.79 N.m -> M = 1.5 N.m",
+  "value": 1.88,
+  "unit": "MPa",
+  "limit": 20.0,
+  "SF": 10.7,
+  "note": ""
+ },
+ {
+  "part": "cẳng PETG (20 x 12)",
+  "case": "uốn NGANG do lực bên 12 N ở bàn chân [ước tính: 0.3 x 40 N]",
+  "value": 3.25,
+  "unit": "MPa",
+  "limit": 20.0,
+  "SF": 6.2,
+  "note": "hướng yếu nhất"
+ },
+ {
+  "part": "cẳng PETG",
+  "case": "độ võng ngang ở bàn chân, lực bên 12 N (công-xôn, tiết diện TB 17 x 12)",
+  "value": 2.39,
+  "unit": "mm",
+  "limit": null,
+  "SF": null,
+  "note": "ước tính; v2.2 tương đương (cẳng 14 mm)"
+ }
+]

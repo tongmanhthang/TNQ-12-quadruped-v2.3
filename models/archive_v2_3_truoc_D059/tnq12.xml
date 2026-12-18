@@ -1,0 +1,154 @@
+<!-- TỰ SINH bởi scripts/gen_model.py (CAD TNQ-12 v2.3). Đừng sửa tay: sửa config / CAD rồi chạy lại. -->
+<mujoco model="tnq12">
+  <compiler angle="radian" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast"/>
+  <default>
+    <default class="servo">
+      <!-- Servo DS3225-class: giới hạn mô-men = 75% mô-men kẹt 2.38 N.m = 1.79 N.m.
+           damping ~ hãm sức phản điện động; armature ~ quán tính rotor qua hộp số 275:1 [ước tính]. -->
+      <joint damping="0.3" armature="0.01" frictionloss="0.05"/>
+      <position kp="30" forcerange="-1.787 1.787"/>
+    </default>
+    <default class="visual"><geom type="mesh" contype="0" conaffinity="0" group="2" density="0" material="shell"/></default>
+    <default class="limbcol"><geom contype="2" conaffinity="3" group="3" density="0" rgba="1 0 0 0.3"/></default>
+    <default class="foot"><geom contype="2" conaffinity="3" friction="0.9 0.02 0.01" condim="3" rgba="0.1 0.1 0.1 1" density="0"/></default>
+  </default>
+  <asset>
+    <material name="shell" rgba="0.92 0.92 0.90 1"/>
+    <material name="graphite" rgba="0.19 0.20 0.21 1"/>
+    <material name="teal" rgba="0.0 0.59 0.63 1"/>
+    <mesh name="base" file="meshes_v2_3/base.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="FL_shoulder" file="meshes_v2_3/FL_shoulder.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="FL_thigh" file="meshes_v2_3/FL_thigh.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="FL_calf" file="meshes_v2_3/FL_calf.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="FR_shoulder" file="meshes_v2_3/FR_shoulder.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="FR_thigh" file="meshes_v2_3/FR_thigh.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="FR_calf" file="meshes_v2_3/FR_calf.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="RL_shoulder" file="meshes_v2_3/RL_shoulder.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="RL_thigh" file="meshes_v2_3/RL_thigh.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="RL_calf" file="meshes_v2_3/RL_calf.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="RR_shoulder" file="meshes_v2_3/RR_shoulder.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="RR_thigh" file="meshes_v2_3/RR_thigh.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="RR_calf" file="meshes_v2_3/RR_calf.stl" scale="0.001 0.001 0.001"/>
+  </asset>
+  <worldbody>
+    <body name="base" pos="0 0 0.2200">
+      <freejoint name="root"/>
+      <inertial pos="0.00133115 0.000253088 -0.00536474" mass="1.32659" fullinertia="0.00224168 0.00919559 0.00945296 4.39398e-06 -7.91876e-06 -1.47311e-05"/>
+      <geom class="visual" mesh="base" material="shell"/>
+      <geom name="base_col0" class="limbcol" type="box" pos="0 0 0.002" size="0.088 0.057 0.044"/>
+      <geom name="base_col1" class="limbcol" type="box" pos="0.1595 0 0.012" size="0.0105 0.032 0.03"/>
+      <geom name="base_col2" class="limbcol" type="box" pos="0.0915 0 -0.048" size="0.0515 0.007 0.006"/>
+      <geom name="base_col3" class="limbcol" type="box" pos="-0.0915 0 -0.048" size="0.0515 0.007 0.006"/>
+      <site name="imu" pos="0.016 0 -0.008" size="0.01"/>
+
+      <body name="FL_shoulder" pos="0.115 0.043 0">
+        <inertial pos="0.000525382 0.000193446 -0.00559249" mass="0.135428" fullinertia="0.000110924 5.41107e-05 9.54766e-05 9.38449e-09 -3.97912e-07 -1.24086e-05"/>
+        <joint name="FL_abad" axis="1 0 0" range="-0.06 0.4" class="servo"/>
+        <geom class="visual" mesh="FL_shoulder" material="teal"/>
+        <body name="FL_thigh" pos="0 0.0720 0">
+          <inertial pos="-0.000246563 -0.0292971 -0.0567743" mass="0.196889" fullinertia="0.00034339 0.000322036 4.5319e-05 -2.70347e-06 3.13369e-06 2.29555e-05"/>
+          <joint name="FL_hip" axis="0 1 0" range="-1.2 1.2" class="servo"/>
+          <geom class="visual" mesh="FL_thigh" material="shell"/>
+          <geom name="FL_thigh_col0" class="limbcol" type="box" pos="-0.0021 -0.032 -0.034" size="0.0156 0.022 0.05"/>
+          <geom name="FL_thigh_col1" class="limbcol" type="box" pos="0 -0.027 -0.1085" size="0.0125 0.0145 0.0245"/>
+          <body name="FL_calf" pos="0 0 -0.1200">
+            <inertial pos="-7.0898e-05 -0.00496483 -0.0588938" mass="0.0512231" fullinertia="0.000156046 0.000149342 9.5612e-06 2.46831e-08 9.32183e-07 1.4552e-05"/>
+            <joint name="FL_knee" axis="0 1 0" range="-2.2 -0.35" class="servo"/>
+            <geom class="visual" mesh="FL_calf" material="graphite"/>
+            <geom name="FL_calf_col" class="limbcol" type="capsule" fromto="0 0 -0.008 0 0 -0.118" size="0.01"/>
+            <geom name="FL_foot" class="foot" type="sphere" size="0.015" pos="0 0 -0.1300"/>
+            <site name="FL_foot_site" pos="0 0 -0.1300" size="0.0190"/>
+          </body>
+        </body>
+      </body>
+      <body name="FR_shoulder" pos="0.115 -0.043 0">
+        <inertial pos="0.000525382 -0.000193446 -0.00559249" mass="0.135428" fullinertia="0.000110924 5.41107e-05 9.54766e-05 -9.38449e-09 -3.97912e-07 1.24086e-05"/>
+        <joint name="FR_abad" axis="1 0 0" range="-0.4 0.06" class="servo"/>
+        <geom class="visual" mesh="FR_shoulder" material="teal"/>
+        <body name="FR_thigh" pos="0 -0.0720 0">
+          <inertial pos="-0.000246567 0.0292971 -0.0567749" mass="0.196889" fullinertia="0.00034339 0.000322036 4.53189e-05 2.70334e-06 3.13363e-06 -2.29551e-05"/>
+          <joint name="FR_hip" axis="0 1 0" range="-1.2 1.2" class="servo"/>
+          <geom class="visual" mesh="FR_thigh" material="shell"/>
+          <geom name="FR_thigh_col0" class="limbcol" type="box" pos="-0.0021 0.032 -0.034" size="0.0156 0.022 0.05"/>
+          <geom name="FR_thigh_col1" class="limbcol" type="box" pos="0 0.027 -0.1085" size="0.0125 0.0145 0.0245"/>
+          <body name="FR_calf" pos="0 0 -0.1200">
+            <inertial pos="-7.09223e-05 0.00496497 -0.0588938" mass="0.0512231" fullinertia="0.000156046 0.000149342 9.56113e-06 -2.48239e-08 9.32103e-07 -1.45515e-05"/>
+            <joint name="FR_knee" axis="0 1 0" range="-2.2 -0.35" class="servo"/>
+            <geom class="visual" mesh="FR_calf" material="graphite"/>
+            <geom name="FR_calf_col" class="limbcol" type="capsule" fromto="0 0 -0.008 0 0 -0.118" size="0.01"/>
+            <geom name="FR_foot" class="foot" type="sphere" size="0.015" pos="0 0 -0.1300"/>
+            <site name="FR_foot_site" pos="0 0 -0.1300" size="0.0190"/>
+          </body>
+        </body>
+      </body>
+      <body name="RL_shoulder" pos="-0.115 0.043 0">
+        <inertial pos="-0.000525382 0.000193446 -0.00559249" mass="0.135428" fullinertia="0.000110924 5.41107e-05 9.54766e-05 -9.38449e-09 3.97912e-07 -1.24086e-05"/>
+        <joint name="RL_abad" axis="1 0 0" range="-0.12 0.4" class="servo"/>
+        <geom class="visual" mesh="RL_shoulder" material="teal"/>
+        <body name="RL_thigh" pos="0 0.0720 0">
+          <inertial pos="-0.000241292 -0.0293 -0.0567655" mass="0.196952" fullinertia="0.000343467 0.000322115 4.53423e-05 -2.69419e-06 3.10416e-06 2.29712e-05"/>
+          <joint name="RL_hip" axis="0 1 0" range="0 1.6" class="servo"/>
+          <geom class="visual" mesh="RL_thigh" material="shell"/>
+          <geom name="RL_thigh_col0" class="limbcol" type="box" pos="-0.0021 -0.032 -0.034" size="0.0156 0.022 0.05"/>
+          <geom name="RL_thigh_col1" class="limbcol" type="box" pos="0 -0.027 -0.1085" size="0.0125 0.0145 0.0245"/>
+          <body name="RL_calf" pos="0 0 -0.1200">
+            <inertial pos="-7.0898e-05 -0.00496483 -0.0588938" mass="0.0512231" fullinertia="0.000156046 0.000149342 9.5612e-06 2.46831e-08 9.32183e-07 1.4552e-05"/>
+            <joint name="RL_knee" axis="0 1 0" range="-2.2 -0.35" class="servo"/>
+            <geom class="visual" mesh="RL_calf" material="graphite"/>
+            <geom name="RL_calf_col" class="limbcol" type="capsule" fromto="0 0 -0.008 0 0 -0.118" size="0.01"/>
+            <geom name="RL_foot" class="foot" type="sphere" size="0.015" pos="0 0 -0.1300"/>
+            <site name="RL_foot_site" pos="0 0 -0.1300" size="0.0190"/>
+          </body>
+        </body>
+      </body>
+      <body name="RR_shoulder" pos="-0.115 -0.043 0">
+        <inertial pos="-0.000525382 -0.000193446 -0.00559249" mass="0.135428" fullinertia="0.000110924 5.41107e-05 9.54766e-05 9.38449e-09 3.97912e-07 1.24086e-05"/>
+        <joint name="RR_abad" axis="1 0 0" range="-0.4 0.12" class="servo"/>
+        <geom class="visual" mesh="RR_shoulder" material="teal"/>
+        <body name="RR_thigh" pos="0 -0.0720 0">
+          <inertial pos="-0.000246567 0.0292971 -0.0567749" mass="0.196889" fullinertia="0.00034339 0.000322036 4.53189e-05 2.70334e-06 3.13363e-06 -2.29551e-05"/>
+          <joint name="RR_hip" axis="0 1 0" range="0 1.6" class="servo"/>
+          <geom class="visual" mesh="RR_thigh" material="shell"/>
+          <geom name="RR_thigh_col0" class="limbcol" type="box" pos="-0.0021 0.032 -0.034" size="0.0156 0.022 0.05"/>
+          <geom name="RR_thigh_col1" class="limbcol" type="box" pos="0 0.027 -0.1085" size="0.0125 0.0145 0.0245"/>
+          <body name="RR_calf" pos="0 0 -0.1200">
+            <inertial pos="-7.09223e-05 0.00496497 -0.0588938" mass="0.0512231" fullinertia="0.000156046 0.000149342 9.56113e-06 -2.48239e-08 9.32103e-07 -1.45515e-05"/>
+            <joint name="RR_knee" axis="0 1 0" range="-2.2 -0.35" class="servo"/>
+            <geom class="visual" mesh="RR_calf" material="graphite"/>
+            <geom name="RR_calf_col" class="limbcol" type="capsule" fromto="0 0 -0.008 0 0 -0.118" size="0.01"/>
+            <geom name="RR_foot" class="foot" type="sphere" size="0.015" pos="0 0 -0.1300"/>
+            <site name="RR_foot_site" pos="0 0 -0.1300" size="0.0190"/>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="FL_abad_act" joint="FL_abad" class="servo"/>
+    <position name="FL_hip_act" joint="FL_hip" class="servo"/>
+    <position name="FL_knee_act" joint="FL_knee" class="servo"/>
+    <position name="FR_abad_act" joint="FR_abad" class="servo"/>
+    <position name="FR_hip_act" joint="FR_hip" class="servo"/>
+    <position name="FR_knee_act" joint="FR_knee" class="servo"/>
+    <position name="RL_abad_act" joint="RL_abad" class="servo"/>
+    <position name="RL_hip_act" joint="RL_hip" class="servo"/>
+    <position name="RL_knee_act" joint="RL_knee" class="servo"/>
+    <position name="RR_abad_act" joint="RR_abad" class="servo"/>
+    <position name="RR_hip_act" joint="RR_hip" class="servo"/>
+    <position name="RR_knee_act" joint="RR_knee" class="servo"/>
+  </actuator>
+  <sensor>
+    <gyro name="gyro" site="imu"/>
+    <accelerometer name="accel" site="imu"/>
+    <framequat name="base_quat" objtype="site" objname="imu"/>
+    <velocimeter name="base_linvel" site="imu"/>
+    <touch name="FL_touch" site="FL_foot_site"/>
+    <touch name="FR_touch" site="FR_foot_site"/>
+    <touch name="RL_touch" site="RL_foot_site"/>
+    <touch name="RR_touch" site="RR_foot_site"/>
+  </sensor>
+  <keyframe>
+    <key name="stand" qpos="0 0 0.22 1 0 0 0 0 0.697723 -1.2142 0 0.697723 -1.2142 0 0.697723 -1.2142 0 0.697723 -1.2142" ctrl="0 0.697723 -1.2142 0 0.697723 -1.2142 0 0.697723 -1.2142 0 0.697723 -1.2142"/>
+  </keyframe>
+</mujoco>

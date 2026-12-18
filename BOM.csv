@@ -1,0 +1,28 @@
+id,nhom,linh_kien,thong_so,so_luong,don_gia_uoc_tinh_vnd,thanh_tien_uoc_tinh_vnd,trang_thai,ghi_chu
+1,dong_co,Servo 25kg loai DS3225,"25 kg.cm @6.8V, 40x20x40.4 mm, 25T, 180 do",12,165000,1980000,chua_mua,gia shop Tuyet Nga; do kich thuoc khi co hang
+2,dong_co,Horn dia nhom 25T,"Ø25 x 3 mm, 4 lo M3 PCD 18 (CHUA XAC NHAN)",12,20000,240000,chua_mua,"neu servo kem horn dia thi bo; v2.3: 4 horn goi bat tay quay nhom"
+3,dieu_khien,ESP32-S3 DevKitC,N8R8 hoac N16R8,1,220000,220000,chua_mua,firmware Leika ho tro
+4,dieu_khien,PCA9685,16 kenh PWM I2C 0x40,1,90000,90000,chua_mua,chi dung tin hieu
+5,cam_bien,MPU6050 (GY-521),I2C 0x68,1,35000,35000,chua_mua,nang cap ICM-20948 sau
+6,cam_bien,INA219,I2C 0x41 shunt 0.01 ohm,1,50000,50000,chua_mua,do dong/ap pin
+7,cam_bien,HC-SR04,khoang cach 2 dau do cach 26 mm,1,25000,25000,chua_mua,ECHO qua cau chia ap
+8,nguon,Buck SZBK07,20A dat 6.5V co quat,1,250000,250000,chua_mua,phuong an B: 2 buck
+9,nguon,Buck LM2596,5V 3A,1,25000,25000,chua_mua,
+10,nguon,MOSFET/relay cat nguon servo,>=30A,1,40000,40000,chua_mua,
+11,nguon,Pin LiPo 2S,3000 mAh >=25C XT60,1,550000,550000,chua_mua,
+12,nguon,Sac can bang LiPo,iMax B6 hoac tuong duong,1,400000,400000,chua_mua,neu chua co
+13,nguon,"Bo bao ve + dau noi (CAD v2.2): cau chi luoi mini 25A + de ATM; cong tac rocker KCD1 >=15A; XT60 gan panel (sac tai cho) + XT60 dau pin; day noi dai balance JST-XH 3P gan panel; tu 2200uF/16V low-ESR; 2 cut noi Wago 221-415; coi bao ap cell",bo,1,120000,120000,chua_mua,"gia gop uoc tinh nhu v2.1; vi tri trong CAD: 02_DESIGN/ELECTRONICS.md §8"
+14,co_khi,O bi 625ZZ + 635ZZ,"625ZZ 5x16x5 x12; 635ZZ 5x19x6 x4",16,12000,192000,chua_mua,4 abad truoc + 4 hong ngoai + 4 goi trong (625) + 4 goi ngoai (635) - D-053
+15,co_khi,Truc abad sau + chot hong,"4 bu long M5x20 ISO4762 + 4 dai oc M5 nylock DIN985 + 4 ong dem 7.5/5.3x3; 4 chot Ø5x14 m6 ISO8734 + 4 ong dem 7.5/5.2x2",1,60000,60000,chua_mua,CAD v2.1 (K1/K8)
+16,co_khi,Vit luc giac M3,"16 M3x20 (4 cai cua dem chan cu thua sau D-054) + 4 M3x18 (ban chan D-054) + 8 M3x16 + 6 M3x12 + 52 M3x10 + 52 M3x8 + 4 M3x25; 20 dai oc M3 + 4 nylock",1,180000,180000,chua_mua,so luong dem tu CAD v2.1 (CAD_AUDIT §3); mua du 10%
+17,co_khi,Insert ren nong M3,"lo in Ø4.0; dai 4-5.7 mm",100,1500,150000,chua_mua,CAD v2.1 can 78
+18,co_khi,Vit M2.5x12 + dai oc M2.5; bang keo xop 2 mat; day rut,bo,1,40000,40000,chua_mua,bat mach (tru M2.5 in lien)
+19,vat_lieu,Nhua PETG,1 kg (trang + graphite + teal),2,250000,500000,chua_mua,~1.1 kg chi tiet in
+20,vat_lieu,Nhua TPU 95A,250 g,1,120000,120000,chua_mua,ban chan dang ung D-054 (4 x 11 g + in thu); TPU 85A bam hon neu may in duoc
+21,day,Day silicone 14/18/22 AWG + day noi dai servo,bo,1,150000,150000,chua_mua,
+22,khac,Day dai velcro 20 mm,1,1,15000,15000,chua_mua,giu pin
+23,nguon,Bo bao ve sac (D-034),"cau chi luoi 10A + de cho cong sac; NTC 10k B3950 + R 10k; tui chong chay LiPo",1,60000,60000,chua_mua,"gia uoc tinh; ELECTRONICS §8-9"
+24,co_khi,Co cau goi v2.3 (D-044/D-048),"4 tay quay PHANG nhom 6061 day 2.5 (r 22, 4 lo M3 bat horn dia 25T - do horn that) + 4 thanh day nhom 6061 6x2.5 dai 62 tam lo, lo Ø4.1 H8 - cat laser/CNC theo cad/v2_3/drawings",1,150000,150000,chua_mua,gia cat laser uoc tinh
+25,co_khi,Bu long vai goi + chot thanh day,"4 bu long vai ISO 7379 Ø5x45 (ren M4) + 4 ong dem 8/5.1x6.5; 8 bu long vai ISO 7379 Ø4 ren M3 + 4 dai oc mong M3 DIN439; vong dem 0.5 mm; 4 ong dem 8/5.1x18 giua 2 o goi; 4 ong lot dong Ø6/4x12 (lo chot cang)",1,150000,150000,chua_mua,"gia uoc tinh; insert M3 dai 6 mm co go cho lo chot cang"
+26,dieu_khien,Tam PCB duc lo 7x3 cm + 2 header cai 1x22,de cam ESP32-S3-DevKitC-1 (board khong co lo vit),1,20000,20000,chua_mua,D-047
+,,,,,,TONG (tu in 3D),,,5.81 trieu (v2.1: +125k bu long/vit/insert; v2.2: +60k bo bao ve sac; v2.3: +430k co cau goi, 8 o bi, ong lot, tam PCB); in thue them 0.6-1.5 trieu

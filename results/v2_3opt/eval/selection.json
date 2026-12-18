@@ -1,0 +1,79 @@
+{
+  "rule": "D-043 (TB đạt chuẩn 3 vận tốc + TB đạt chuẩn độ vững); 6M thay 3M chỉ khi điểm cao hơn ≥ 0.05",
+  "best_3M": "dr_s0_3M",
+  "best_6M": "dr_s2_6M",
+  "picked": "dr_s0_3M",
+  "scores": {
+    "gait": {
+      "main": 0.7666666666666666,
+      "robust": 0.49999999999999994,
+      "score": 1.2666666666666666,
+      "model": "",
+      "tau_sat_main_0.15": 31.624000000000002
+    },
+    "dr_s0_3M": {
+      "main": 1.0,
+      "robust": 0.9285714285714286,
+      "score": 1.9285714285714286,
+      "model": "/home/dell/tnq12/runs/ttcs_residual_dr_s0_v23/final_model.zip",
+      "tau_sat_main_0.15": 8.112
+    },
+    "dr_s0_6M": {
+      "main": 0.9333333333333332,
+      "robust": 0.9,
+      "score": 1.8333333333333333,
+      "model": "/home/dell/tnq12/runs/ttcs_residual_dr_s0_v23opt/final_model.zip",
+      "tau_sat_main_0.15": 4.05
+    },
+    "dr_s1_3M": {
+      "main": 0.8666666666666667,
+      "robust": 0.557142857142857,
+      "score": 1.4238095238095236,
+      "model": "/home/dell/tnq12/runs/ttcs_residual_dr_s1_v23/final_model.zip",
+      "tau_sat_main_0.15": 6.984
+    },
+    "dr_s1_6M": {
+      "main": 0.9666666666666667,
+      "robust": 0.7999999999999999,
+      "score": 1.7666666666666666,
+      "model": "/home/dell/tnq12/runs/ttcs_residual_dr_s1_v23opt/final_model.zip",
+      "tau_sat_main_0.15": 4.098000000000001
+    },
+    "dr_s2_3M": {
+      "main": 0.9333333333333332,
+      "robust": 0.7999999999999999,
+      "score": 1.7333333333333332,
+      "model": "/home/dell/tnq12/runs/ttcs_residual_dr_s2_v23/final_model.zip",
+      "tau_sat_main_0.15": 17.41
+    },
+    "dr_s2_6M": {
+      "main": 1.0,
+      "robust": 0.857142857142857,
+      "score": 1.857142857142857,
+      "model": "/home/dell/tnq12/runs/ttcs_residual_dr_s2_v23opt/final_model.zip",
+      "tau_sat_main_0.15": 8.132000000000001
+    },
+    "leikarew_dr_s0": {
+      "main": 1.0,
+      "robust": 0.8857142857142858,
+      "score": 1.8857142857142857,
+      "model": "/home/dell/tnq12/runs/ttcs_leikarew_dr_s0_v23opt/final_model.zip",
+      "tau_sat_main_0.15": 26.338
+    },
+    "leikarew_dr_s1": {
+      "main": 1.0,
+      "robust": 0.8571428571428571,
+      "score": 1.8571428571428572,
+      "model": "/home/dell/tnq12/runs/ttcs_leikarew_dr_s1_v23opt/final_model.zip",
+      "tau_sat_main_0.15": 24.912
+    },
+    "leikarew_dr_s2": {
+      "main": 1.0,
+      "robust": 0.8,
+      "score": 1.8,
+      "model": "/home/dell/tnq12/runs/ttcs_leikarew_dr_s2_v23opt/final_model.zip",
+      "tau_sat_main_0.15": 45.809999999999995
+    }
+  },
+  "eval_seeds": "5000..5009"
+}

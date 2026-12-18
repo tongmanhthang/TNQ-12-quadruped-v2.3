@@ -1,0 +1,8 @@
+{
+  "max_abs_d_rms_pct": 7.503445911510989,
+  "falls_same": true,
+  "chon": "vong_kin",
+  "seeds": 10,
+  "seconds": 10.0,
+  "tieu_chi": "|ΔRMS mô-men gối| ≤ 3 % và số lượt ngã không đổi -> tương đương; ngược lại -> vòng kín"
+}

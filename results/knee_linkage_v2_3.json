@@ -1,0 +1,318 @@
+{
+ "dead_point_margin_deg": 25.5424585069321,
+ "sin_theta_min": 0.4311798310096886,
+ "rod_force_N": {
+  "gioi_han_mo_phong_1.79": 188.70000522312958,
+  "ket_servo_2.38": 251.21515207363188
+ },
+ "min_clearance_mm": {
+  "tay_quay[horn_disc_25T_knee]-dui[femur_v23_inner]": {
+   "mm": 12.5,
+   "beta_rad": 0.967
+  },
+  "tay_quay[horn_disc_25T_knee]-dui[femur_v23_outer]": {
+   "mm": 2.5,
+   "beta_rad": 0.35
+  },
+  "tay_quay[horn_disc_25T_knee]-dui[bearing_635ZZ_knee_outer]": {
+   "mm": 40.078,
+   "beta_rad": 1.131
+  },
+  "tay_quay[horn_disc_25T_knee]-cang[calf_v23]": {
+   "mm": 29.196,
+   "beta_rad": 2.2
+  },
+  "tay_quay[horn_disc_25T_knee]-cang[foot_paw_TPU_dog]": {
+   "mm": 69.788,
+   "beta_rad": 2.2
+  },
+  "tay_quay[horn_disc_25T_knee]-cang[bolt_M3x18_ISO4762_foot_v23]": {
+   "mm": 85.731,
+   "beta_rad": 2.2
+  },
+  "tay_quay[horn_disc_25T_knee]-cang[spacer_8x5.1x6.5_knee]": {
+   "mm": 45.5,
+   "beta_rad": 1.912
+  },
+  "tay_quay[horn_disc_25T_knee]-cang[pin_ISO7379_d4x16_M3_calf_through]": {
+   "mm": 35.708,
+   "beta_rad": 2.2
+  },
+  "tay_quay[horn_disc_25T_knee]-cang[nut_M3_DIN439_thin_calf]": {
+   "mm": 34.967,
+   "beta_rad": 2.2
+  },
+  "tay_quay[knee_crank_plate_Al_2.5]-dui[femur_v23_inner]": {
+   "mm": 15.5,
+   "beta_rad": 0.35
+  },
+  "tay_quay[knee_crank_plate_Al_2.5]-dui[femur_v23_outer]": {
+   "mm": 5.5,
+   "beta_rad": 0.35
+  },
+  "tay_quay[knee_crank_plate_Al_2.5]-dui[bearing_635ZZ_knee_outer]": {
+   "mm": 29.73,
+   "beta_rad": 0.35
+  },
+  "tay_quay[knee_crank_plate_Al_2.5]-cang[calf_v23]": {
+   "mm": 25.548,
+   "beta_rad": 0.35
+  },
+  "tay_quay[knee_crank_plate_Al_2.5]-cang[foot_paw_TPU_dog]": {
+   "mm": 60.798,
+   "beta_rad": 2.2
+  },
+  "tay_quay[knee_crank_plate_Al_2.5]-cang[bolt_M3x18_ISO4762_foot_v23]": {
+   "mm": 76.57,
+   "beta_rad": 2.2
+  },
+  "tay_quay[knee_crank_plate_Al_2.5]-cang[spacer_8x5.1x6.5_knee]": {
+   "mm": 34.717,
+   "beta_rad": 0.35
+  },
+  "tay_quay[knee_crank_plate_Al_2.5]-cang[pin_ISO7379_d4x16_M3_calf_through]": {
+   "mm": 35.707,
+   "beta_rad": 2.2
+  },
+  "tay_quay[knee_crank_plate_Al_2.5]-cang[nut_M3_DIN439_thin_calf]": {
+   "mm": 35.101,
+   "beta_rad": 2.2
+  },
+  "tay_quay[screw_M3x6_horn_knee_x4]-dui[femur_v23_inner]": {
+   "mm": 13.0,
+   "beta_rad": 1.419
+  },
+  "tay_quay[screw_M3x6_horn_knee_x4]-dui[femur_v23_outer]": {
+   "mm": 3.0,
+   "beta_rad": 0.35
+  },
+  "tay_quay[screw_M3x6_horn_knee_x4]-dui[bearing_635ZZ_knee_outer]": {
+   "mm": 41.534,
+   "beta_rad": 1.501
+  },
+  "tay_quay[screw_M3x6_horn_knee_x4]-cang[calf_v23]": {
+   "mm": 29.884,
+   "beta_rad": 2.2
+  },
+  "tay_quay[screw_M3x6_horn_knee_x4]-cang[foot_paw_TPU_dog]": {
+   "mm": 72.103,
+   "beta_rad": 2.2
+  },
+  "tay_quay[screw_M3x6_horn_knee_x4]-cang[bolt_M3x18_ISO4762_foot_v23]": {
+   "mm": 87.787,
+   "beta_rad": 2.2
+  },
+  "tay_quay[screw_M3x6_horn_knee_x4]-cang[spacer_8x5.1x6.5_knee]": {
+   "mm": 46.29,
+   "beta_rad": 1.501
+  },
+  "tay_quay[screw_M3x6_horn_knee_x4]-cang[pin_ISO7379_d4x16_M3_calf_through]": {
+   "mm": 36.874,
+   "beta_rad": 2.2
+  },
+  "tay_quay[screw_M3x6_horn_knee_x4]-cang[nut_M3_DIN439_thin_calf]": {
+   "mm": 36.936,
+   "beta_rad": 2.2
+  },
+  "tay_quay[pin_ISO7379_d4_M3_crank]-dui[femur_v23_inner]": {
+   "mm": 10.7,
+   "beta_rad": 0.35
+  },
+  "tay_quay[pin_ISO7379_d4_M3_crank]-dui[femur_v23_outer]": {
+   "mm": 0.7,
+   "beta_rad": 0.35
+  },
+  "tay_quay[pin_ISO7379_d4_M3_crank]-dui[bearing_635ZZ_knee_outer]": {
+   "mm": 31.246,
+   "beta_rad": 0.35
+  },
+  "tay_quay[pin_ISO7379_d4_M3_crank]-cang[calf_v23]": {
+   "mm": 26.52,
+   "beta_rad": 0.35
+  },
+  "tay_quay[pin_ISO7379_d4_M3_crank]-cang[foot_paw_TPU_dog]": {
+   "mm": 61.717,
+   "beta_rad": 2.2
+  },
+  "tay_quay[pin_ISO7379_d4_M3_crank]-cang[bolt_M3x18_ISO4762_foot_v23]": {
+   "mm": 77.349,
+   "beta_rad": 2.2
+  },
+  "tay_quay[pin_ISO7379_d4_M3_crank]-cang[spacer_8x5.1x6.5_knee]": {
+   "mm": 35.736,
+   "beta_rad": 0.35
+  },
+  "tay_quay[pin_ISO7379_d4_M3_crank]-cang[pin_ISO7379_d4x16_M3_calf_through]": {
+   "mm": 55.686,
+   "beta_rad": 2.077
+  },
+  "tay_quay[pin_ISO7379_d4_M3_crank]-cang[nut_M3_DIN439_thin_calf]": {
+   "mm": 56.031,
+   "beta_rad": 0.761
+  },
+  "tay_quay[nut_M3_DIN439_thin_crank]-dui[femur_v23_inner]": {
+   "mm": 10.6,
+   "beta_rad": 0.391
+  },
+  "tay_quay[nut_M3_DIN439_thin_crank]-dui[femur_v23_outer]": {
+   "mm": 0.6,
+   "beta_rad": 0.35
+  },
+  "tay_quay[nut_M3_DIN439_thin_crank]-dui[bearing_635ZZ_knee_outer]": {
+   "mm": 30.968,
+   "beta_rad": 0.35
+  },
+  "tay_quay[nut_M3_DIN439_thin_crank]-cang[calf_v23]": {
+   "mm": 27.997,
+   "beta_rad": 0.35
+  },
+  "tay_quay[nut_M3_DIN439_thin_crank]-cang[foot_paw_TPU_dog]": {
+   "mm": 63.058,
+   "beta_rad": 2.2
+  },
+  "tay_quay[nut_M3_DIN439_thin_crank]-cang[bolt_M3x18_ISO4762_foot_v23]": {
+   "mm": 78.844,
+   "beta_rad": 2.2
+  },
+  "tay_quay[nut_M3_DIN439_thin_crank]-cang[spacer_8x5.1x6.5_knee]": {
+   "mm": 36.463,
+   "beta_rad": 0.35
+  },
+  "tay_quay[nut_M3_DIN439_thin_crank]-cang[pin_ISO7379_d4x16_M3_calf_through]": {
+   "mm": 57.25,
+   "beta_rad": 1.337
+  },
+  "tay_quay[nut_M3_DIN439_thin_crank]-cang[nut_M3_DIN439_thin_calf]": {
+   "mm": 56.501,
+   "beta_rad": 2.159
+  },
+  "thanh_day-dui[femur_v23_inner]": {
+   "mm": 12.5,
+   "beta_rad": 0.35
+  },
+  "thanh_day-dui[femur_v23_outer]": {
+   "mm": 2.5,
+   "beta_rad": 0.35
+  },
+  "thanh_day-dui[bearing_635ZZ_knee_outer]": {
+   "mm": 2.5,
+   "beta_rad": 0.35
+  },
+  "thanh_day-cang[calf_v23]": {
+   "mm": 1.5,
+   "beta_rad": 0.35
+  },
+  "thanh_day-cang[foot_paw_TPU_dog]": {
+   "mm": 61.53,
+   "beta_rad": 2.2
+  },
+  "thanh_day-cang[bolt_M3x18_ISO4762_foot_v23]": {
+   "mm": 77.528,
+   "beta_rad": 2.2
+  },
+  "thanh_day-cang[spacer_8x5.1x6.5_knee]": {
+   "mm": 2.487,
+   "beta_rad": 0.35
+  },
+  "thanh_day-cang[nut_M3_DIN439_thin_calf]": {
+   "mm": 0.1,
+   "beta_rad": 0.35
+  },
+  "thanh_day-tay_quay[horn_disc_25T_knee]": {
+   "mm": 0.968,
+   "beta_rad": 2.2
+  },
+  "thanh_day-tay_quay[knee_crank_plate_Al_2.5]": {
+   "mm": 0.5,
+   "beta_rad": 0.35
+  },
+  "thanh_day-tay_quay[screw_M3x6_horn_knee_x4]": {
+   "mm": 4.991,
+   "beta_rad": 2.2
+  },
+  "cang[calf_v23]-dui[femur_v23_inner]": {
+   "mm": 16.5,
+   "beta_rad": 0.35
+  },
+  "cang[calf_v23]-dui[femur_v23_outer]": {
+   "mm": 6.5,
+   "beta_rad": 0.473
+  },
+  "cang[calf_v23]-dui[bearing_635ZZ_knee_outer]": {
+   "mm": 6.5,
+   "beta_rad": 0.35
+  },
+  "cang[foot_paw_TPU_dog]-dui[femur_v23_inner]": {
+   "mm": 71.375,
+   "beta_rad": 2.2
+  },
+  "cang[foot_paw_TPU_dog]-dui[femur_v23_outer]": {
+   "mm": 69.812,
+   "beta_rad": 2.2
+  },
+  "cang[foot_paw_TPU_dog]-dui[bearing_635ZZ_knee_outer]": {
+   "mm": 98.532,
+   "beta_rad": 1.46
+  },
+  "cang[bolt_M3x18_ISO4762_foot_v23]-dui[femur_v23_inner]": {
+   "mm": 85.611,
+   "beta_rad": 2.2
+  },
+  "cang[bolt_M3x18_ISO4762_foot_v23]-dui[femur_v23_outer]": {
+   "mm": 85.045,
+   "beta_rad": 2.2
+  },
+  "cang[bolt_M3x18_ISO4762_foot_v23]-dui[bearing_635ZZ_knee_outer]": {
+   "mm": 112.001,
+   "beta_rad": 1.46
+  },
+  "cang[pin_ISO7379_d4x16_M3_calf_through]-dui[femur_v23_inner]": {
+   "mm": 11.951,
+   "beta_rad": 2.2
+  },
+  "cang[pin_ISO7379_d4x16_M3_calf_through]-dui[femur_v23_outer]": {
+   "mm": 6.117,
+   "beta_rad": 2.2
+  },
+  "cang[pin_ISO7379_d4x16_M3_calf_through]-dui[bearing_635ZZ_knee_outer]": {
+   "mm": 10.772,
+   "beta_rad": 1.583
+  },
+  "cang[nut_M3_DIN439_thin_calf]-dui[femur_v23_inner]": {
+   "mm": 11.359,
+   "beta_rad": 2.2
+  },
+  "cang[nut_M3_DIN439_thin_calf]-dui[femur_v23_outer]": {
+   "mm": 4.949,
+   "beta_rad": 2.2
+  },
+  "cang[nut_M3_DIN439_thin_calf]-dui[bearing_635ZZ_knee_outer]": {
+   "mm": 9.772,
+   "beta_rad": 1.131
+  },
+  "tay_quay[horn_disc_25T_knee]-gia_vai": {
+   "mm": 29.512,
+   "beta_rad": 1.83
+  },
+  "tay_quay[knee_crank_plate_Al_2.5]-gia_vai": {
+   "mm": 25.935,
+   "beta_rad": 2.2
+  },
+  "tay_quay[screw_M3x6_horn_knee_x4]-gia_vai": {
+   "mm": 30.267,
+   "beta_rad": 1.501
+  },
+  "tay_quay[pin_ISO7379_d4_M3_crank]-gia_vai": {
+   "mm": 26.935,
+   "beta_rad": 2.2
+  },
+  "tay_quay[nut_M3_DIN439_thin_crank]-gia_vai": {
+   "mm": 27.774,
+   "beta_rad": 2.2
+  },
+  "thanh_day-gia_vai": {
+   "mm": 26.443,
+   "beta_rad": 2.2
+  }
+ }
+}

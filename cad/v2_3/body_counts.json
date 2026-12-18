@@ -1,0 +1,18 @@
+{
+ "bodies_fusion": 223,
+ "per_component": {
+  "base": 87,
+  "FL_shoulder": 8,
+  "FL_thigh": 18,
+  "FL_calf": 8,
+  "FR_shoulder": 8,
+  "FR_thigh": 18,
+  "FR_calf": 8,
+  "RL_shoulder": 8,
+  "RL_thigh": 18,
+  "RL_calf": 8,
+  "RR_shoulder": 8,
+  "RR_thigh": 18,
+  "RR_calf": 8
+ }
+}

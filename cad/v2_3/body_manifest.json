@@ -1,0 +1,2009 @@
+[
+ {
+  "component": "base",
+  "body": "servo_abad_FL_case",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 28800.0,
+  "mass_g": 54.32,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "servo_abad_FL_flange",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 2572.9,
+  "mass_g": 4.85,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "servo_abad_FL_boss",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 398.2,
+  "mass_g": 0.75,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "servo_abad_FL_spline25T",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 42.4,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "servo_abad_FR_case",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 28800.0,
+  "mass_g": 54.32,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "servo_abad_FR_flange",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 2572.9,
+  "mass_g": 4.85,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "servo_abad_FR_boss",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 398.2,
+  "mass_g": 0.75,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "servo_abad_FR_spline25T",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 42.4,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "bearing_bracket_F",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 32928.4,
+  "mass_g": 37.87,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "servo_abad_RL_case",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 28800.0,
+  "mass_g": 54.32,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "servo_abad_RL_flange",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 2572.9,
+  "mass_g": 4.85,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "servo_abad_RL_boss",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 398.2,
+  "mass_g": 0.75,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "servo_abad_RL_spline25T",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 42.4,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "servo_abad_RR_case",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 28800.0,
+  "mass_g": 54.32,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "servo_abad_RR_flange",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 2572.9,
+  "mass_g": 4.85,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "servo_abad_RR_boss",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 398.2,
+  "mass_g": 0.75,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "servo_abad_RR_spline25T",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 42.4,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "bearing_bracket_R",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 32928.4,
+  "mass_g": 37.87,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "head",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 33099.9,
+  "mass_g": 38.06,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "camera_lens",
+  "material": "TD_mass_camera_lens",
+  "volume_mm3": 339.3,
+  "mass_g": 3.0,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "ultrasonic_HC_SR04",
+  "material": "TD_mass_ultrasonic_HC_SR04",
+  "volume_mm3": 2412.7,
+  "mass_g": 4.5,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "ultrasonic_HC_SR04 (1)",
+  "material": "TD_mass_ultrasonic_HC_SR04",
+  "volume_mm3": 2412.7,
+  "mass_g": 4.5,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "tail",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 20201.1,
+  "mass_g": 23.23,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "battery_LiPo_2S_3000",
+  "material": "TD_mass_battery_LiPo_2S_3000",
+  "volume_mm3": 125840.0,
+  "mass_g": 175.0,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "deck_lower",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 31882.6,
+  "mass_g": 36.67,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "deck_upper",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 20820.0,
+  "mass_g": 23.94,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "standoff_M2_5_h5",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 69.5,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "standoff_M2_5_h5 (1)",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 69.5,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "standoff_M2_5_h5 (2)",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 69.5,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "standoff_M2_5_h5 (3)",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 69.5,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "standoff_M2_5_h5 (4)",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 69.5,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "standoff_M2_5_h5 (5)",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 69.5,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "standoff_M2_5_h5 (6)",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 69.5,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "standoff_M2_5_h5 (7)",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 69.5,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "bolt_M5x20_ISO4762_abad_FL",
+  "material": "Stainless Steel",
+  "volume_mm3": 676.4,
+  "mass_g": 5.41,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "spacer_7.5x5.3x3_abad_FL",
+  "material": "Stainless Steel",
+  "volume_mm3": 66.4,
+  "mass_g": 0.53,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "nut_M5_nylock_DIN985_abad_FL",
+  "material": "Stainless Steel",
+  "volume_mm3": 179.0,
+  "mass_g": 1.43,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "bolt_M5x20_ISO4762_abad_FR",
+  "material": "Stainless Steel",
+  "volume_mm3": 676.4,
+  "mass_g": 5.41,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "spacer_7.5x5.3x3_abad_FR",
+  "material": "Stainless Steel",
+  "volume_mm3": 66.4,
+  "mass_g": 0.53,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "nut_M5_nylock_DIN985_abad_FR",
+  "material": "Stainless Steel",
+  "volume_mm3": 179.0,
+  "mass_g": 1.43,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "bolt_M5x20_ISO4762_abad_RL",
+  "material": "Stainless Steel",
+  "volume_mm3": 676.4,
+  "mass_g": 5.41,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "spacer_7.5x5.3x3_abad_RL",
+  "material": "Stainless Steel",
+  "volume_mm3": 66.4,
+  "mass_g": 0.53,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "nut_M5_nylock_DIN985_abad_RL",
+  "material": "Stainless Steel",
+  "volume_mm3": 179.0,
+  "mass_g": 1.43,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "bolt_M5x20_ISO4762_abad_RR",
+  "material": "Stainless Steel",
+  "volume_mm3": 676.4,
+  "mass_g": 5.41,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "spacer_7.5x5.3x3_abad_RR",
+  "material": "Stainless Steel",
+  "volume_mm3": 66.4,
+  "mass_g": 0.53,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "nut_M5_nylock_DIN985_abad_RR",
+  "material": "Stainless Steel",
+  "volume_mm3": 179.0,
+  "mass_g": 1.43,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "keel_F",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 19413.9,
+  "mass_g": 22.33,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "keel_R",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 19413.9,
+  "mass_g": 22.33,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "switch_rocker_KCD1_main",
+  "material": "TD_mass_switch_rocker_KCD1_main",
+  "volume_mm3": 4952.5,
+  "mass_g": 6.0,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "xt60_panel_charge",
+  "material": "TD_mass_xt60_panel_charge",
+  "volume_mm3": 2720.0,
+  "mass_g": 8.0,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "jst_xh3_balance_port",
+  "material": "TD_mass_jst_xh3_balance_port",
+  "volume_mm3": 600.0,
+  "mass_g": 2.0,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "fuse_holder_ATM_25A",
+  "material": "TD_mass_fuse_holder_ATM_25A",
+  "volume_mm3": 4144.0,
+  "mass_g": 5.0,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "MOSFET_servo_cutoff",
+  "material": "TD_mass_MOSFET_servo_cutoff",
+  "volume_mm3": 7514.0,
+  "mass_g": 8.0,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "capacitor_2200uF_16V",
+  "material": "TD_mass_capacitor_2200uF_16V",
+  "volume_mm3": 3451.0,
+  "mass_g": 6.0,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "power_distribution_block",
+  "material": "TD_mass_power_distribution_block",
+  "volume_mm3": 5130.0,
+  "mass_g": 10.0,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "perfboard_70x30_ESP32_carrier",
+  "material": "TD_mass_ESP32_S3_DevKitC",
+  "volume_mm3": 3360.0,
+  "mass_g": 5.0,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "header_female_2x22_ESP32",
+  "material": "TD_mass_ESP32_S3_DevKitC",
+  "volume_mm3": 2375.8,
+  "mass_g": 3.53,
+  "lumps": 2,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "ESP32_S3_DevKitC1_PCB",
+  "material": "TD_mass_ESP32_S3_DevKitC",
+  "volume_mm3": 2549.8,
+  "mass_g": 3.79,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "ESP32_S3_WROOM1_module",
+  "material": "TD_mass_ESP32_S3_DevKitC",
+  "volume_mm3": 1422.9,
+  "mass_g": 2.12,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "ESP32_S3_USB_x2",
+  "material": "TD_mass_ESP32_S3_DevKitC",
+  "volume_mm3": 380.8,
+  "mass_g": 0.57,
+  "lumps": 2,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "PCA9685_Adafruit815_PCB",
+  "material": "TD_mass_PCA9685",
+  "volume_mm3": 2540.0,
+  "mass_g": 3.45,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "PCA9685_servo_headers_4x3x4",
+  "material": "TD_mass_PCA9685",
+  "volume_mm3": 2632.3,
+  "mass_g": 3.57,
+  "lumps": 4,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "PCA9685_IC_TSSOP28",
+  "material": "TD_mass_PCA9685",
+  "volume_mm3": 51.2,
+  "mass_g": 0.07,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "PCA9685_power_terminal",
+  "material": "TD_mass_PCA9685",
+  "volume_mm3": 765.0,
+  "mass_g": 1.04,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "PCA9685_io_headers_2x6",
+  "material": "TD_mass_PCA9685",
+  "volume_mm3": 646.0,
+  "mass_g": 0.88,
+  "lumps": 2,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "LM2596_module_PCB",
+  "material": "TD_mass_LM2596_5V",
+  "volume_mm3": 1444.8,
+  "mass_g": 3.94,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "LM2596_caps_220uF_x2",
+  "material": "TD_mass_LM2596_5V",
+  "volume_mm3": 1206.4,
+  "mass_g": 3.29,
+  "lumps": 2,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "LM2596_inductor",
+  "material": "TD_mass_LM2596_5V",
+  "volume_mm3": 1008.0,
+  "mass_g": 2.75,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "LM2596_IC_TO263",
+  "material": "TD_mass_LM2596_5V",
+  "volume_mm3": 315.0,
+  "mass_g": 0.86,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "LM2596_trimmer",
+  "material": "TD_mass_LM2596_5V",
+  "volume_mm3": 427.5,
+  "mass_g": 1.17,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "GY521_MPU6050_PCB",
+  "material": "TD_mass_IMU_MPU6050",
+  "volume_mm3": 537.6,
+  "mass_g": 1.1,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "MPU6050_chip",
+  "material": "TD_mass_IMU_MPU6050",
+  "volume_mm3": 14.4,
+  "mass_g": 0.03,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "GY521_header_1x8",
+  "material": "TD_mass_IMU_MPU6050",
+  "volume_mm3": 426.7,
+  "mass_g": 0.87,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "INA219_module_PCB",
+  "material": "TD_mass_INA219_current_sensor",
+  "volume_mm3": 909.8,
+  "mass_g": 1.81,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "INA219_shunt_R010",
+  "material": "TD_mass_INA219_current_sensor",
+  "volume_mm3": 14.4,
+  "mass_g": 0.03,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "INA219_screw_terminal",
+  "material": "TD_mass_INA219_current_sensor",
+  "volume_mm3": 765.0,
+  "mass_g": 1.52,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "INA219_header_1x6",
+  "material": "TD_mass_INA219_current_sensor",
+  "volume_mm3": 323.9,
+  "mass_g": 0.64,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "SZBK07_PCB_60x54",
+  "material": "TD_mass_buck_SZBK07_20A",
+  "volume_mm3": 5203.2,
+  "mass_g": 15.49,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "SZBK07_heatsinks_x2",
+  "material": "TD_mass_buck_SZBK07_20A",
+  "volume_mm3": 14880.0,
+  "mass_g": 44.29,
+  "lumps": 2,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "SZBK07_inductor",
+  "material": "TD_mass_buck_SZBK07_20A",
+  "volume_mm3": 6804.4,
+  "mass_g": 20.25,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "SZBK07_caps_x2",
+  "material": "TD_mass_buck_SZBK07_20A",
+  "volume_mm3": 3125.9,
+  "mass_g": 9.3,
+  "lumps": 2,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "SZBK07_terminals",
+  "material": "TD_mass_buck_SZBK07_20A",
+  "volume_mm3": 1904.0,
+  "mass_g": 5.67,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "base",
+  "body": "chassis_tub",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 171920.0,
+  "mass_g": 197.71,
+  "lumps": 3,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "bulkhead_F",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 14719.9,
+  "mass_g": 16.93,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "bulkhead_R",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 14719.9,
+  "mass_g": 16.93,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "top_cover_front",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 40696.9,
+  "mass_g": 46.8,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "base",
+  "body": "top_cover_rear",
+  "material": "TD_PETG_FDM_thin (1150 kg/m3, uoc tinh)",
+  "volume_mm3": 40696.9,
+  "mass_g": 46.8,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "FL_shoulder",
+  "body": "abad_horn_25T",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1472.6,
+  "mass_g": 3.98,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_shoulder",
+  "body": "shoulder_bracket",
+  "material": "TD_PETG_FDM_thick (850 kg/m3, uoc tinh)",
+  "volume_mm3": 66985.3,
+  "mass_g": 56.94,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "FL_shoulder",
+  "body": "bearing_625ZZ",
+  "material": "Stainless Steel",
+  "volume_mm3": 907.1,
+  "mass_g": 7.26,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_shoulder",
+  "body": "servo_hip_case",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 28800.0,
+  "mass_g": 54.32,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_shoulder",
+  "body": "servo_hip_flange",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 2572.9,
+  "mass_g": 4.85,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_shoulder",
+  "body": "servo_hip_boss",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 398.2,
+  "mass_g": 0.75,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_shoulder",
+  "body": "servo_hip_spline25T",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 42.4,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_shoulder",
+  "body": "bearing_625ZZ_hip_outer",
+  "material": "Stainless Steel",
+  "volume_mm3": 907.1,
+  "mass_g": 7.26,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_thigh",
+  "body": "hip_horn_25T",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1472.6,
+  "mass_g": 3.98,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_thigh",
+  "body": "servo_knee_case",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 28800.0,
+  "mass_g": 54.32,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_thigh",
+  "body": "servo_knee_flange",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 2572.9,
+  "mass_g": 4.85,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_thigh",
+  "body": "servo_knee_boss",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 398.2,
+  "mass_g": 0.75,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_thigh",
+  "body": "servo_knee_spline25T",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 42.4,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_thigh",
+  "body": "dowel_pin_5x14_ISO8734_hip",
+  "material": "Stainless Steel",
+  "volume_mm3": 274.9,
+  "mass_g": 2.2,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_thigh",
+  "body": "spacer_7.5x5.2x2_hip",
+  "material": "Stainless Steel",
+  "volume_mm3": 45.9,
+  "mass_g": 0.37,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_thigh",
+  "body": "femur_v23_inner",
+  "material": "TD_PETG_FDM_thick (850 kg/m3, uoc tinh)",
+  "volume_mm3": 79716.5,
+  "mass_g": 67.76,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "FL_thigh",
+  "body": "femur_v23_outer",
+  "material": "TD_PETG_FDM_thick (850 kg/m3, uoc tinh)",
+  "volume_mm3": 29353.3,
+  "mass_g": 24.95,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "FL_thigh",
+  "body": "knee_link_rod_Al_6x2.5",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1007.8,
+  "mass_g": 2.72,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_thigh",
+  "body": "bearing_625ZZ_knee_inner",
+  "material": "Stainless Steel",
+  "volume_mm3": 907.1,
+  "mass_g": 7.26,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_thigh",
+  "body": "pin_ISO7379_d4_M3_crank",
+  "material": "Stainless Steel",
+  "volume_mm3": 151.7,
+  "mass_g": 1.21,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_thigh",
+  "body": "nut_M3_DIN439_thin_crank",
+  "material": "Stainless Steel",
+  "volume_mm3": 30.0,
+  "mass_g": 0.24,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_thigh",
+  "body": "horn_disc_25T_knee",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1389.6,
+  "mass_g": 3.75,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_thigh",
+  "body": "knee_crank_plate_Al_2.5",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1320.4,
+  "mass_g": 3.57,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_thigh",
+  "body": "screw_M3x6_horn_knee_x4",
+  "material": "Stainless Steel",
+  "volume_mm3": 240.7,
+  "mass_g": 1.93,
+  "lumps": 4,
+  "printed": false
+ },
+ {
+  "component": "FL_thigh",
+  "body": "bearing_635ZZ_knee_outer",
+  "material": "Stainless Steel",
+  "volume_mm3": 1583.4,
+  "mass_g": 12.67,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_thigh",
+  "body": "spacer_8x5.1x18_knee_between_bearings",
+  "material": "Stainless Steel",
+  "volume_mm3": 537.1,
+  "mass_g": 4.3,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_calf",
+  "body": "calf_v23",
+  "material": "TD_PETG_FDM_thick (850 kg/m3, uoc tinh)",
+  "volume_mm3": 28953.9,
+  "mass_g": 24.61,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "FL_calf",
+  "body": "knee_shaft_ISO7379_d5x45",
+  "material": "Stainless Steel",
+  "volume_mm3": 1177.1,
+  "mass_g": 9.42,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_calf",
+  "body": "spacer_8x5.1x6.5_knee",
+  "material": "Stainless Steel",
+  "volume_mm3": 193.9,
+  "mass_g": 1.55,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_calf",
+  "body": "pin_ISO7379_d4x16_M3_calf_through",
+  "material": "Stainless Steel",
+  "volume_mm3": 283.6,
+  "mass_g": 2.27,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_calf",
+  "body": "nut_M3_DIN439_thin_calf",
+  "material": "Stainless Steel",
+  "volume_mm3": 30.0,
+  "mass_g": 0.24,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_calf",
+  "body": "foot_paw_TPU_dog",
+  "material": "TD_TPU95A_50pct (650 kg/m3, uoc tinh)",
+  "volume_mm3": 16940.7,
+  "mass_g": 11.01,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "FL_calf",
+  "body": "bolt_M3x18_ISO4762_foot_v23",
+  "material": "Stainless Steel",
+  "volume_mm3": 198.5,
+  "mass_g": 1.59,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FL_calf",
+  "body": "nut_M3_nylock_DIN985_foot_v23",
+  "material": "Stainless Steel",
+  "volume_mm3": 66.8,
+  "mass_g": 0.53,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_shoulder",
+  "body": "abad_horn_25T",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1472.6,
+  "mass_g": 3.98,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_shoulder",
+  "body": "shoulder_bracket",
+  "material": "TD_PETG_FDM_thick (850 kg/m3, uoc tinh)",
+  "volume_mm3": 66985.3,
+  "mass_g": 56.94,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "FR_shoulder",
+  "body": "bearing_625ZZ",
+  "material": "Stainless Steel",
+  "volume_mm3": 907.1,
+  "mass_g": 7.26,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_shoulder",
+  "body": "servo_hip_case",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 28800.0,
+  "mass_g": 54.32,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_shoulder",
+  "body": "servo_hip_flange",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 2572.9,
+  "mass_g": 4.85,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_shoulder",
+  "body": "servo_hip_boss",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 398.2,
+  "mass_g": 0.75,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_shoulder",
+  "body": "servo_hip_spline25T",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 42.4,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_shoulder",
+  "body": "bearing_625ZZ_hip_outer",
+  "material": "Stainless Steel",
+  "volume_mm3": 907.1,
+  "mass_g": 7.26,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_thigh",
+  "body": "hip_horn_25T",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1472.6,
+  "mass_g": 3.98,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_thigh",
+  "body": "servo_knee_case",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 28800.0,
+  "mass_g": 54.32,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_thigh",
+  "body": "servo_knee_flange",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 2572.9,
+  "mass_g": 4.85,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_thigh",
+  "body": "servo_knee_boss",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 398.2,
+  "mass_g": 0.75,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_thigh",
+  "body": "servo_knee_spline25T",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 42.4,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_thigh",
+  "body": "dowel_pin_5x14_ISO8734_hip",
+  "material": "Stainless Steel",
+  "volume_mm3": 274.9,
+  "mass_g": 2.2,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_thigh",
+  "body": "spacer_7.5x5.2x2_hip",
+  "material": "Stainless Steel",
+  "volume_mm3": 45.9,
+  "mass_g": 0.37,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_thigh",
+  "body": "femur_v23_outer",
+  "material": "TD_PETG_FDM_thick (850 kg/m3, uoc tinh)",
+  "volume_mm3": 29353.2,
+  "mass_g": 24.95,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "FR_thigh",
+  "body": "femur_v23_inner",
+  "material": "TD_PETG_FDM_thick (850 kg/m3, uoc tinh)",
+  "volume_mm3": 79715.3,
+  "mass_g": 67.76,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "FR_thigh",
+  "body": "knee_link_rod_Al_6x2.5",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1007.8,
+  "mass_g": 2.72,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_thigh",
+  "body": "bearing_625ZZ_knee_inner",
+  "material": "Stainless Steel",
+  "volume_mm3": 907.1,
+  "mass_g": 7.26,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_thigh",
+  "body": "pin_ISO7379_d4_M3_crank",
+  "material": "Stainless Steel",
+  "volume_mm3": 151.7,
+  "mass_g": 1.21,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_thigh",
+  "body": "nut_M3_DIN439_thin_crank",
+  "material": "Stainless Steel",
+  "volume_mm3": 30.0,
+  "mass_g": 0.24,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_thigh",
+  "body": "horn_disc_25T_knee",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1389.6,
+  "mass_g": 3.75,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_thigh",
+  "body": "knee_crank_plate_Al_2.5",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1320.4,
+  "mass_g": 3.57,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_thigh",
+  "body": "screw_M3x6_horn_knee_x4",
+  "material": "Stainless Steel",
+  "volume_mm3": 240.7,
+  "mass_g": 1.93,
+  "lumps": 4,
+  "printed": false
+ },
+ {
+  "component": "FR_thigh",
+  "body": "bearing_635ZZ_knee_outer",
+  "material": "Stainless Steel",
+  "volume_mm3": 1583.4,
+  "mass_g": 12.67,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_thigh",
+  "body": "spacer_8x5.1x18_knee_between_bearings",
+  "material": "Stainless Steel",
+  "volume_mm3": 537.1,
+  "mass_g": 4.3,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_calf",
+  "body": "calf_v23",
+  "material": "TD_PETG_FDM_thick (850 kg/m3, uoc tinh)",
+  "volume_mm3": 28953.9,
+  "mass_g": 24.61,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "FR_calf",
+  "body": "knee_shaft_ISO7379_d5x45",
+  "material": "Stainless Steel",
+  "volume_mm3": 1177.1,
+  "mass_g": 9.42,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_calf",
+  "body": "spacer_8x5.1x6.5_knee",
+  "material": "Stainless Steel",
+  "volume_mm3": 193.9,
+  "mass_g": 1.55,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_calf",
+  "body": "pin_ISO7379_d4x16_M3_calf_through",
+  "material": "Stainless Steel",
+  "volume_mm3": 283.6,
+  "mass_g": 2.27,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_calf",
+  "body": "nut_M3_DIN439_thin_calf",
+  "material": "Stainless Steel",
+  "volume_mm3": 30.0,
+  "mass_g": 0.24,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_calf",
+  "body": "foot_paw_TPU_dog",
+  "material": "TD_TPU95A_50pct (650 kg/m3, uoc tinh)",
+  "volume_mm3": 16941.6,
+  "mass_g": 11.01,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "FR_calf",
+  "body": "bolt_M3x18_ISO4762_foot_v23",
+  "material": "Stainless Steel",
+  "volume_mm3": 198.5,
+  "mass_g": 1.59,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "FR_calf",
+  "body": "nut_M3_nylock_DIN985_foot_v23",
+  "material": "Stainless Steel",
+  "volume_mm3": 66.8,
+  "mass_g": 0.53,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_shoulder",
+  "body": "abad_horn_25T",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1472.6,
+  "mass_g": 3.98,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_shoulder",
+  "body": "shoulder_bracket",
+  "material": "TD_PETG_FDM_thick (850 kg/m3, uoc tinh)",
+  "volume_mm3": 66985.3,
+  "mass_g": 56.94,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "RL_shoulder",
+  "body": "bearing_625ZZ",
+  "material": "Stainless Steel",
+  "volume_mm3": 907.1,
+  "mass_g": 7.26,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_shoulder",
+  "body": "servo_hip_case",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 28800.0,
+  "mass_g": 54.32,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_shoulder",
+  "body": "servo_hip_flange",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 2572.9,
+  "mass_g": 4.85,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_shoulder",
+  "body": "servo_hip_boss",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 398.2,
+  "mass_g": 0.75,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_shoulder",
+  "body": "servo_hip_spline25T",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 42.4,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_shoulder",
+  "body": "bearing_625ZZ_hip_outer",
+  "material": "Stainless Steel",
+  "volume_mm3": 907.1,
+  "mass_g": 7.26,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_thigh",
+  "body": "hip_horn_25T",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1472.6,
+  "mass_g": 3.98,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_thigh",
+  "body": "servo_knee_case",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 28800.0,
+  "mass_g": 54.32,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_thigh",
+  "body": "servo_knee_flange",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 2572.9,
+  "mass_g": 4.85,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_thigh",
+  "body": "servo_knee_boss",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 398.2,
+  "mass_g": 0.75,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_thigh",
+  "body": "servo_knee_spline25T",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 42.4,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_thigh",
+  "body": "dowel_pin_5x14_ISO8734_hip",
+  "material": "Stainless Steel",
+  "volume_mm3": 274.9,
+  "mass_g": 2.2,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_thigh",
+  "body": "spacer_7.5x5.2x2_hip",
+  "material": "Stainless Steel",
+  "volume_mm3": 45.9,
+  "mass_g": 0.37,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_thigh",
+  "body": "femur_v23_inner",
+  "material": "TD_PETG_FDM_thick (850 kg/m3, uoc tinh)",
+  "volume_mm3": 79787.0,
+  "mass_g": 67.82,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "RL_thigh",
+  "body": "femur_v23_outer",
+  "material": "TD_PETG_FDM_thick (850 kg/m3, uoc tinh)",
+  "volume_mm3": 29353.5,
+  "mass_g": 24.95,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "RL_thigh",
+  "body": "knee_link_rod_Al_6x2.5",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1007.8,
+  "mass_g": 2.72,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_thigh",
+  "body": "bearing_625ZZ_knee_inner",
+  "material": "Stainless Steel",
+  "volume_mm3": 907.1,
+  "mass_g": 7.26,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_thigh",
+  "body": "pin_ISO7379_d4_M3_crank",
+  "material": "Stainless Steel",
+  "volume_mm3": 151.7,
+  "mass_g": 1.21,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_thigh",
+  "body": "nut_M3_DIN439_thin_crank",
+  "material": "Stainless Steel",
+  "volume_mm3": 30.0,
+  "mass_g": 0.24,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_thigh",
+  "body": "horn_disc_25T_knee",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1389.6,
+  "mass_g": 3.75,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_thigh",
+  "body": "knee_crank_plate_Al_2.5",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1320.4,
+  "mass_g": 3.57,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_thigh",
+  "body": "screw_M3x6_horn_knee_x4",
+  "material": "Stainless Steel",
+  "volume_mm3": 240.7,
+  "mass_g": 1.93,
+  "lumps": 4,
+  "printed": false
+ },
+ {
+  "component": "RL_thigh",
+  "body": "bearing_635ZZ_knee_outer",
+  "material": "Stainless Steel",
+  "volume_mm3": 1583.4,
+  "mass_g": 12.67,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_thigh",
+  "body": "spacer_8x5.1x18_knee_between_bearings",
+  "material": "Stainless Steel",
+  "volume_mm3": 537.1,
+  "mass_g": 4.3,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_calf",
+  "body": "calf_v23",
+  "material": "TD_PETG_FDM_thick (850 kg/m3, uoc tinh)",
+  "volume_mm3": 28953.9,
+  "mass_g": 24.61,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "RL_calf",
+  "body": "knee_shaft_ISO7379_d5x45",
+  "material": "Stainless Steel",
+  "volume_mm3": 1177.1,
+  "mass_g": 9.42,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_calf",
+  "body": "spacer_8x5.1x6.5_knee",
+  "material": "Stainless Steel",
+  "volume_mm3": 193.9,
+  "mass_g": 1.55,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_calf",
+  "body": "pin_ISO7379_d4x16_M3_calf_through",
+  "material": "Stainless Steel",
+  "volume_mm3": 283.6,
+  "mass_g": 2.27,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_calf",
+  "body": "nut_M3_DIN439_thin_calf",
+  "material": "Stainless Steel",
+  "volume_mm3": 30.0,
+  "mass_g": 0.24,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_calf",
+  "body": "foot_paw_TPU_dog",
+  "material": "TD_TPU95A_50pct (650 kg/m3, uoc tinh)",
+  "volume_mm3": 16940.7,
+  "mass_g": 11.01,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "RL_calf",
+  "body": "bolt_M3x18_ISO4762_foot_v23",
+  "material": "Stainless Steel",
+  "volume_mm3": 198.5,
+  "mass_g": 1.59,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RL_calf",
+  "body": "nut_M3_nylock_DIN985_foot_v23",
+  "material": "Stainless Steel",
+  "volume_mm3": 66.8,
+  "mass_g": 0.53,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_shoulder",
+  "body": "abad_horn_25T",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1472.6,
+  "mass_g": 3.98,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_shoulder",
+  "body": "shoulder_bracket",
+  "material": "TD_PETG_FDM_thick (850 kg/m3, uoc tinh)",
+  "volume_mm3": 66985.3,
+  "mass_g": 56.94,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "RR_shoulder",
+  "body": "bearing_625ZZ",
+  "material": "Stainless Steel",
+  "volume_mm3": 907.1,
+  "mass_g": 7.26,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_shoulder",
+  "body": "servo_hip_case",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 28800.0,
+  "mass_g": 54.32,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_shoulder",
+  "body": "servo_hip_flange",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 2572.9,
+  "mass_g": 4.85,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_shoulder",
+  "body": "servo_hip_boss",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 398.2,
+  "mass_g": 0.75,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_shoulder",
+  "body": "servo_hip_spline25T",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 42.4,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_shoulder",
+  "body": "bearing_625ZZ_hip_outer",
+  "material": "Stainless Steel",
+  "volume_mm3": 907.1,
+  "mass_g": 7.26,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_thigh",
+  "body": "hip_horn_25T",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1472.6,
+  "mass_g": 3.98,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_thigh",
+  "body": "servo_knee_case",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 28800.0,
+  "mass_g": 54.32,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_thigh",
+  "body": "servo_knee_flange",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 2572.9,
+  "mass_g": 4.85,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_thigh",
+  "body": "servo_knee_boss",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 398.2,
+  "mass_g": 0.75,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_thigh",
+  "body": "servo_knee_spline25T",
+  "material": "TD_servo_DS3225_equiv (60 g/chiec)",
+  "volume_mm3": 42.4,
+  "mass_g": 0.08,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_thigh",
+  "body": "dowel_pin_5x14_ISO8734_hip",
+  "material": "Stainless Steel",
+  "volume_mm3": 274.9,
+  "mass_g": 2.2,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_thigh",
+  "body": "spacer_7.5x5.2x2_hip",
+  "material": "Stainless Steel",
+  "volume_mm3": 45.9,
+  "mass_g": 0.37,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_thigh",
+  "body": "femur_v23_outer",
+  "material": "TD_PETG_FDM_thick (850 kg/m3, uoc tinh)",
+  "volume_mm3": 29353.2,
+  "mass_g": 24.95,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "RR_thigh",
+  "body": "femur_v23_inner",
+  "material": "TD_PETG_FDM_thick (850 kg/m3, uoc tinh)",
+  "volume_mm3": 79715.3,
+  "mass_g": 67.76,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "RR_thigh",
+  "body": "knee_link_rod_Al_6x2.5",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1007.8,
+  "mass_g": 2.72,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_thigh",
+  "body": "bearing_625ZZ_knee_inner",
+  "material": "Stainless Steel",
+  "volume_mm3": 907.1,
+  "mass_g": 7.26,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_thigh",
+  "body": "pin_ISO7379_d4_M3_crank",
+  "material": "Stainless Steel",
+  "volume_mm3": 151.7,
+  "mass_g": 1.21,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_thigh",
+  "body": "nut_M3_DIN439_thin_crank",
+  "material": "Stainless Steel",
+  "volume_mm3": 30.0,
+  "mass_g": 0.24,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_thigh",
+  "body": "horn_disc_25T_knee",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1389.6,
+  "mass_g": 3.75,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_thigh",
+  "body": "knee_crank_plate_Al_2.5",
+  "material": "Aluminum 6061",
+  "volume_mm3": 1320.4,
+  "mass_g": 3.57,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_thigh",
+  "body": "screw_M3x6_horn_knee_x4",
+  "material": "Stainless Steel",
+  "volume_mm3": 240.7,
+  "mass_g": 1.93,
+  "lumps": 4,
+  "printed": false
+ },
+ {
+  "component": "RR_thigh",
+  "body": "bearing_635ZZ_knee_outer",
+  "material": "Stainless Steel",
+  "volume_mm3": 1583.4,
+  "mass_g": 12.67,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_thigh",
+  "body": "spacer_8x5.1x18_knee_between_bearings",
+  "material": "Stainless Steel",
+  "volume_mm3": 537.1,
+  "mass_g": 4.3,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_calf",
+  "body": "calf_v23",
+  "material": "TD_PETG_FDM_thick (850 kg/m3, uoc tinh)",
+  "volume_mm3": 28953.9,
+  "mass_g": 24.61,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "RR_calf",
+  "body": "knee_shaft_ISO7379_d5x45",
+  "material": "Stainless Steel",
+  "volume_mm3": 1177.1,
+  "mass_g": 9.42,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_calf",
+  "body": "spacer_8x5.1x6.5_knee",
+  "material": "Stainless Steel",
+  "volume_mm3": 193.9,
+  "mass_g": 1.55,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_calf",
+  "body": "pin_ISO7379_d4x16_M3_calf_through",
+  "material": "Stainless Steel",
+  "volume_mm3": 283.6,
+  "mass_g": 2.27,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_calf",
+  "body": "nut_M3_DIN439_thin_calf",
+  "material": "Stainless Steel",
+  "volume_mm3": 30.0,
+  "mass_g": 0.24,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_calf",
+  "body": "foot_paw_TPU_dog",
+  "material": "TD_TPU95A_50pct (650 kg/m3, uoc tinh)",
+  "volume_mm3": 16941.6,
+  "mass_g": 11.01,
+  "lumps": 1,
+  "printed": true
+ },
+ {
+  "component": "RR_calf",
+  "body": "bolt_M3x18_ISO4762_foot_v23",
+  "material": "Stainless Steel",
+  "volume_mm3": 198.5,
+  "mass_g": 1.59,
+  "lumps": 1,
+  "printed": false
+ },
+ {
+  "component": "RR_calf",
+  "body": "nut_M3_nylock_DIN985_foot_v23",
+  "material": "Stainless Steel",
+  "volume_mm3": 66.8,
+  "mass_g": 0.53,
+  "lumps": 1,
+  "printed": false
+ }
+]

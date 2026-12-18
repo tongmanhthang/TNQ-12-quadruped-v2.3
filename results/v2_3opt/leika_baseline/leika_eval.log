@@ -1,0 +1,7 @@
+gait  vx 0.03: đạt 10/10, ngã 0, v_fwd TB +0.0300, bám TB 0.88
+gait  vx 0.05: đạt 10/10, ngã 0, v_fwd TB +0.0520, bám TB 0.85
+gait  vx 0.07: đạt 10/10, ngã 0, v_fwd TB +0.0742, bám TB 0.80
+ppo   vx 0.03: đạt 10/10, ngã 0, v_fwd TB +0.0287, bám TB 0.64
+ppo   vx 0.05: đạt 10/10, ngã 0, v_fwd TB +0.0510, bám TB 0.67
+ppo   vx 0.07: đạt 10/10, ngã 0, v_fwd TB +0.0740, bám TB 0.66
+video: {'vx_cmd': 0.05, 'seed': 2000, 'steps': 1000, 'fell': 0, 'v_fwd': 0.0510049570027166, 'disp_xy': 0.5096612750734676, 'tracking': 0.6670142700060125, 'success': 1}

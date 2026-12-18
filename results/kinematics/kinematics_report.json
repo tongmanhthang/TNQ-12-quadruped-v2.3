@@ -1,0 +1,271 @@
+{
+ "K1_roundtrip": {
+  "FL": {
+   "samples": 20000,
+   "other_branch_foot_above_hip": 3540,
+   "tested": 16460,
+   "ik_reported_fail": 0,
+   "pos_err_max_mm": 1.2276156489239666e-13,
+   "pos_err_mean_mm": 3.3574637048862916e-14,
+   "q_err_max_rad": 3.337885523535533e-13
+  },
+  "FR": {
+   "samples": 20000,
+   "other_branch_foot_above_hip": 3634,
+   "tested": 16366,
+   "ik_reported_fail": 0,
+   "pos_err_max_mm": 1.5716250041522724e-13,
+   "pos_err_mean_mm": 3.805364668088794e-14,
+   "q_err_max_rad": 1.7352785874891197e-13
+  },
+  "RL": {
+   "samples": 20000,
+   "other_branch_foot_above_hip": 0,
+   "tested": 20000,
+   "ik_reported_fail": 0,
+   "pos_err_max_mm": 1.2417518519112548e-13,
+   "pos_err_mean_mm": 3.534139623137512e-14,
+   "q_err_max_rad": 2.7200464103316335e-15
+  },
+  "RR": {
+   "samples": 20000,
+   "other_branch_foot_above_hip": 0,
+   "tested": 20000,
+   "ik_reported_fail": 0,
+   "pos_err_max_mm": 1.576213700060856e-13,
+   "pos_err_mean_mm": 3.9902319159471076e-14,
+   "q_err_max_rad": 2.7755575615628914e-15
+  }
+ },
+ "K2_python_vs_mujoco": {
+  "FL": {
+   "samples": 2000,
+   "err_max_mm": 1.3742689153563553e-13
+  },
+  "FR": {
+   "samples": 2000,
+   "err_max_mm": 1.1775693440128312e-13
+  },
+  "RL": {
+   "samples": 2000,
+   "err_max_mm": 1.249000902703301e-13
+  },
+  "RR": {
+   "samples": 2000,
+   "err_max_mm": 1.3947004136484322e-13
+  }
+ },
+ "K3_python_vs_fusion": {
+  "FL": {
+   "poses": 6,
+   "err_max_mm": 0.18364429155452777,
+   "err_mean_mm": 0.09890537770215387
+  },
+  "FR": {
+   "poses": 6,
+   "err_max_mm": 0.1858434399027313,
+   "err_mean_mm": 0.12139080490962086
+  },
+  "RL": {
+   "poses": 6,
+   "err_max_mm": 0.18364429155522463,
+   "err_mean_mm": 0.13776093740858364
+  },
+  "RR": {
+   "poses": 6,
+   "err_max_mm": 0.1836442915550901,
+   "err_mean_mm": 0.11238199108436545
+  }
+ },
+ "K4_out_of_workspace": {
+  "dung_binh_thuong (0,72,-205) mm": {
+   "target_mm": [
+    0.0,
+    72.0,
+    -205.0
+   ],
+   "q": [
+    0.0,
+    0.6379,
+    -1.2199
+   ],
+   "q_raw": [
+    0.0,
+    0.6379,
+    -1.2199
+   ],
+   "reachable": true,
+   "within_limits": true,
+   "reason": "",
+   "reached_mm": [
+    -0.0,
+    72.0,
+    -205.0
+   ],
+   "error_mm": 0.0,
+   "q_inside_limits": true
+  },
+  "qua_xa (0,72,-300) mm, > l1+l2": {
+   "target_mm": [
+    0.0,
+    72.0,
+    -300.0
+   ],
+   "q": [
+    0.0,
+    0.1821,
+    -0.35
+   ],
+   "q_raw": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "reachable": false,
+   "within_limits": false,
+   "reason": "too_far,joint_limit:knee",
+   "reached_mm": [
+    -0.0,
+    72.0,
+    -246.2
+   ],
+   "error_mm": 53.81,
+   "q_inside_limits": true
+  },
+  "trong_tru_abad (0,30,0) mm, |yz|<d": {
+   "target_mm": [
+    0.0,
+    30.0,
+    0.0
+   ],
+   "q": [
+    0.0,
+    1.2,
+    -2.6
+   ],
+   "q_raw": [
+    0.0,
+    3.1416,
+    -3.1416
+   ],
+   "reachable": false,
+   "within_limits": false,
+   "reason": "inside_abad_cylinder,too_close,joint_limit:hip,joint_limit:knee",
+   "reached_mm": [
+    16.3,
+    72.0,
+    -65.6
+   ],
+   "error_mm": 79.56,
+   "q_inside_limits": true
+  },
+  "qua_gan (0,72,-5) mm": {
+   "target_mm": [
+    0.0,
+    72.0,
+    -5.0
+   ],
+   "q": [
+    0.0,
+    1.2,
+    -2.6
+   ],
+   "q_raw": [
+    0.0,
+    3.1416,
+    -3.1416
+   ],
+   "reachable": false,
+   "within_limits": false,
+   "reason": "too_close,joint_limit:hip,joint_limit:knee",
+   "reached_mm": [
+    16.3,
+    72.0,
+    -65.6
+   ],
+   "error_mm": 62.72,
+   "q_inside_limits": true
+  },
+  "vuot_hip (-0.24,72,-0.05) m": {
+   "target_mm": [
+    -240.0,
+    72.0,
+    -50.0
+   ],
+   "q": [
+    0.0,
+    1.2,
+    -0.3948
+   ],
+   "q_raw": [
+    0.0,
+    1.5708,
+    -0.3948
+   ],
+   "reachable": true,
+   "within_limits": false,
+   "reason": "joint_limit:hip",
+   "reached_mm": [
+    -205.6,
+    72.0,
+    -133.6
+   ],
+   "error_mm": 90.38,
+   "q_inside_limits": true
+  },
+  "vuot_abad_vao (0,0,-0.205)": {
+   "target_mm": [
+    0.0,
+    0.0,
+    -205.0
+   ],
+   "q": [
+    -0.06,
+    0.6406,
+    -1.225
+   ],
+   "q_raw": [
+    -0.3589,
+    0.7295,
+    -1.3923
+   ],
+   "reachable": true,
+   "within_limits": false,
+   "reason": "joint_limit:abad",
+   "reached_mm": [
+    0.0,
+    59.6,
+    -208.6
+   ],
+   "error_mm": 59.71,
+   "q_inside_limits": true
+  },
+  "vuot_knee (0,72,-0.248) gan duoi thang": {
+   "target_mm": [
+    0.0,
+    72.0,
+    -248.0
+   ],
+   "q": [
+    0.0,
+    0.1821,
+    -0.35
+   ],
+   "q_raw": [
+    0.0,
+    0.1318,
+    -0.2534
+   ],
+   "reachable": true,
+   "within_limits": false,
+   "reason": "joint_limit:knee",
+   "reached_mm": [
+    -0.0,
+    72.0,
+    -246.2
+   ],
+   "error_mm": 1.81,
+   "q_inside_limits": true
+  }
+ }
+}

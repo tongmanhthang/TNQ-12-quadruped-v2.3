@@ -1,0 +1,17 @@
+# File CAD lớn -> Git LFS (cài: sudo apt install git-lfs && git lfs install). KHÔNG đưa models/ vào LFS:
+# mesh mô phỏng phải có sẵn khi clone, kể cả máy chưa cài git-lfs.
+cad/**/*.f3d filter=lfs diff=lfs merge=lfs -text
+cad/**/*.step filter=lfs diff=lfs merge=lfs -text
+cad/**/*.stl filter=lfs diff=lfs merge=lfs -text
+# bản cũ chuyển sang ban_cu/ (D-039) vẫn qua LFS
+ban_cu/cad/**/*.f3d filter=lfs diff=lfs merge=lfs -text
+ban_cu/cad/**/*.step filter=lfs diff=lfs merge=lfs -text
+ban_cu/cad/**/*.stl filter=lfs diff=lfs merge=lfs -text
+*.stl -text
+*.zip -text
+*.mp4 -text
+*.pdf -text
+*.png -text
+# script luôn dùng LF để chạy được trên Ubuntu
+*.sh text eol=lf
+*.py text eol=lf

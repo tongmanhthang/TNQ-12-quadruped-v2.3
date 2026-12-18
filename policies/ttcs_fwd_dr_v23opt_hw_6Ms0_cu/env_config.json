@@ -1,0 +1,35 @@
+{
+  "mode": "residual",
+  "episode_s": 20.0,
+  "vx_range": [
+    0.0,
+    0.15
+  ],
+  "vy_range": [
+    0.0,
+    0.0
+  ],
+  "yaw_range": [
+    0.0,
+    0.0
+  ],
+  "resample_s": 5.0,
+  "mass_range": [
+    0.85,
+    1.15
+  ],
+  "friction_range": [
+    0.4,
+    1.2
+  ],
+  "payload_range": [
+    0.0,
+    0.8
+  ],
+  "push": true,
+  "obs_noise": 0.02,
+  "latency_steps": 1,
+  "servo_speed_limit": true,
+  "reward_version": 1,
+  "scene": "scene_linkage.xml"
+}

@@ -1,0 +1,20 @@
+# môi trường / cache
+.venv/
+.venv_windows/
+__pycache__/
+*.pyc
+.pytest_cache/
+# log huấn luyện, checkpoint (lớn, sinh lại được). Chính sách đã chọn để nộp đặt trong policies/
+runs/
+# file tạm Fusion / Office
+~$*
+*.f3d.bak
+# gói khôi phục lịch sử Git khi chép sang Windows (11/12/2026)
+_khoi_phuc_git/
+# bí mật — không bao giờ đưa lên Git (thêm 11/12/2026 trước khi push GitHub)
+.env
+.env.*
+*.pem
+id_rsa*
+id_ed25519*
+

@@ -1,0 +1,4 @@
+gait: 10 lượt, sai khác tuyệt đối lớn nhất trên ['dist', 'lateral', 'v_fwd', 'tau_sat', 'tau_rms'] = 0; fell khớp
+dr_s1: 10 lượt, sai khác tuyệt đối lớn nhất trên ['dist', 'lateral', 'v_fwd', 'tau_sat', 'tau_rms'] = 0; fell khớp
+nodr_s0: 10 lượt, sai khác tuyệt đối lớn nhất trên ['dist', 'lateral', 'v_fwd', 'tau_sat', 'tau_rms'] = 0; fell khớp
+Python 3.10.12

@@ -1,0 +1,4 @@
+# Dáng đi gốc (không RL) trên MJCF v2.2 + giới hạn mô-men theo tốc độ servo (robotdog/servo_model.py, 6.5 V ước tính), 10 s mỗi vận tốc:
+#   python scripts/evaluate.py --gait-only --vx <v> --seconds 10
+# tau_sat = % bước con 2 ms có ít nhất 1 khớp chạm giới hạn mô-men hiện tại. lateral = trôi ngang sau 10 s (m).
+# _luu_tru/eval_gait_v2_2_last_run_raw.csv (chuyển 12/12/2026) = file thô của lần chạy cuối (0.2 m/s) do evaluate.py ghi.

@@ -1,0 +1,5 @@
+Tách nguồn nhiễu (vx 0.15, 5 lượt seed 0-4) — tau_sat % TB; nodr_s0 vs dr_s1
+  không nhiễu            nodr_s0   7.8   dr_s1   6.0
+  chỉ nhiễu IMU 0.02     nodr_s0  15.4   dr_s1   7.2
+  chỉ trễ 0-1 chu kỳ     nodr_s0  66.0   dr_s1   5.9
+  chỉ đẩy ±15 N          nodr_s0   8.7   dr_s1   7.2

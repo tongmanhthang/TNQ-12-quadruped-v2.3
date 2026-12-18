@@ -1,0 +1,11 @@
+param,value,fell,sat_any_pct,rms_max_pct_stall,tau_max_pct_stall
+armature,0.002,False,18.0,46,75
+armature,0.005,False,24.8,46,75
+armature,0.01,False,72.0,58,75
+armature,0.02,False,95.4,57,75
+kp,15.0,False,13.0,49,75
+kp,30.0,False,72.0,58,75
+kp,60.0,False,68.9,51,75
+damping,0.1,False,81.6,56,75
+damping,0.3,False,72.0,58,75
+damping,0.6,False,69.4,55,75

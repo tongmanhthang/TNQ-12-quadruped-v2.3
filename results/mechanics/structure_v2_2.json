@@ -1,0 +1,92 @@
+{
+ "assumptions": {
+  "E_MPa": 1600.0,
+  "allowable_nominal_MPa": 15.0,
+  "interlayer_strength_MPa": 30.0,
+  "Kt": 2.5,
+  "tau_stall_Nmm": 2380.0,
+  "F_design_N": {
+   "x": 25.130095685346244,
+   "y": 26.00905198936271,
+   "z": 56.322126268668164
+  },
+  "F_trot_p99_N": {
+   "x": 8.330581422148283,
+   "y": 8.89994489218942,
+   "z": 23.253034597924884
+  },
+  "femur_torsion_Nmm": 4926.5,
+  "notes": "F_design = 2 x max lực bàn chân khi trot (MuJoCo, giới hạn mô-men theo tốc độ). Ngã, mỏi: chưa tính."
+ },
+ "calf": {
+  "worst_section_z": -20.25,
+  "worst": {
+   "A": 116.7,
+   "Iv": 4735,
+   "Iu": 2038,
+   "sig_sag": 4.24,
+   "sig_lat": 8.4
+  },
+  "sigma_max_nominal_MPa": 8.4,
+  "sigma_peak_Kt_MPa": 21.0,
+  "tip_deflection_lateral_design_mm": 3.34,
+  "tip_deflection_lateral_trot_p99_mm": 1.14,
+  "tip_deflection_sagittal_stall_mm": 1.21,
+  "Iu_min_mm4": 123,
+  "Iv_min_mm4": 484,
+  "n_slices": 105
+ },
+ "femur": {
+  "worst_bending_z": -22.25,
+  "worst_bending": {
+   "A_inner": 229.6,
+   "pieces_inner": 1,
+   "Iv_inner": 29915,
+   "Iv_both": 45177,
+   "Iu_inner": 28045,
+   "J_both": 10827,
+   "sig_sag_inner": 1.11,
+   "sig_lat_inner": 3.63,
+   "tau_torsion": 3.35
+  },
+  "worst_torsion_z": -22.25,
+  "worst_torsion": {
+   "A_inner": 229.6,
+   "pieces_inner": 1,
+   "Iv_inner": 29915,
+   "Iv_both": 45177,
+   "Iu_inner": 28045,
+   "J_both": 10827,
+   "sig_sag_inner": 1.11,
+   "sig_lat_inner": 3.63,
+   "tau_torsion": 3.35
+  },
+  "sigma_max_nominal_MPa": 3.63,
+  "sigma_peak_Kt_MPa": 9.1,
+  "tau_torsion_max_MPa": 3.35,
+  "min_pieces_inner": 1,
+  "max_pieces_inner": 3,
+  "n_slices": 100,
+  "note": "uốn: chỉ nửa trong chịu (bảo thủ); xoắn: 2 nửa chia theo độ cứng xoắn, mỗi nửa là hộp kín (Bredt)"
+ },
+ "chassis_tub": {
+  "load_N": 53.4,
+  "span_mm": 230,
+  "sigma_max_MPa": 0.464,
+  "mid_deflection_mm": 0.0219,
+  "n_slices": 33,
+  "note": "chỉ chassis_tub (bỏ qua sàn/nắp/keel cùng chịu -> bảo thủ)"
+ },
+ "fasteners": {
+  "horn_4xM3_r_mm": 9.05,
+  "horn_shear_per_screw_N": 65.7,
+  "horn_bearing_stress_PETG_MPa": 5.5,
+  "knee_servo_flange_max_shear_per_screw_N": 28.3,
+  "note": "bảo thủ: toàn bộ mô-men qua vít (thực tế phần lớn qua then hoa 25T). Kéo nhổ insert M3: CHƯA đo."
+ },
+ "knee_servo_shaft_bending_Nm": {
+  "trot_p99": 1.16,
+  "design": 3.38,
+  "note": "lực ngang bàn chân x 130 mm; ổ trong servo chưa có thông số -> rủi ro R3"
+ }
+}

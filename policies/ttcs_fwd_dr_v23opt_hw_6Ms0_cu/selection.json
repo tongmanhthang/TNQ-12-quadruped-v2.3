@@ -1,0 +1,19 @@
+{
+  "decision": "D-064 (Thắng 17/12 23:00): policy cho robot thật = dr_s0_6M; dr_s0_3M vẫn là bản tốt nhất theo D-043 (policies/ttcs_fwd_dr_v23opt/)",
+  "source": "runs/ttcs_residual_dr_s0_v23opt/final_model.zip (6 021 120 bước, huấn luyện tiếp từ ttcs_residual_dr_s0_v23)",
+  "eval": "results/v2_3opt/eval/summary.csv (seed đánh giá 5000–5009)",
+  "dr_s0_6M": {
+    "main": 0.9333333333333332,
+    "robust": 0.9,
+    "score": 1.8333333333333333,
+    "model": "/home/dell/tnq12/runs/ttcs_residual_dr_s0_v23opt/final_model.zip",
+    "tau_sat_main_0.15": 4.05
+  },
+  "dr_s0_3M": {
+    "main": 1.0,
+    "robust": 0.9285714285714286,
+    "score": 1.9285714285714286,
+    "model": "/home/dell/tnq12/runs/ttcs_residual_dr_s0_v23/final_model.zip",
+    "tau_sat_main_0.15": 8.112
+  }
+}
